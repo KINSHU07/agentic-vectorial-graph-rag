@@ -1,5 +1,5 @@
 {
-  "computed_at": "2026-08-01T09:11:38.837247+00:00",
+  "computed_at": "2026-12-27T21:37:05.181876+00:00",
   "algorithm": "Q-Learning with epsilon-greedy routing and a measured post-retrieval state",
   "seed": 42,
   "alpha": 0.1,
@@ -34,108 +34,107 @@
   "q_values": {
     "semantic|entity_0|coverage_low": [
       2.35,
-      -0.26215,
-      -0.31547169,
-      -0.24569072
+      -0.39488503,
+      -0.50988827,
+      -0.35447515
     ],
     "semantic|entity_0|coverage_high": [
       2.35,
-      -0.23357945,
-      -0.31423729,
-      -0.25214553
+      -0.39488503,
+      -0.50988827,
+      -0.35447515
     ],
     "semantic|entity_1|coverage_low": [
       2.35,
-      -0.26215,
-      -0.31547169,
-      -0.24569072
+      -0.39488503,
+      -0.50988827,
+      -0.35447515
     ],
     "semantic|entity_1|coverage_high": [
       2.35,
-      -0.29072055,
-      -0.31670608,
-      -0.23923591
+      -0.39488503,
+      -0.50988827,
+      -0.35447515
     ],
     "relational|entity_0|coverage_low": [
-      -0.28936521,
-      2.34999957,
-      -0.59216526,
-      -0.30594639
+      -0.26699906,
+      2.3499997,
+      -0.59096977,
+      -0.30089328
     ],
     "relational|entity_0|coverage_high": [
-      -0.38506676,
-      2.35,
-      -0.68771453,
-      -0.36969081
+      -0.15516537,
+      2.34999939,
+      -0.4480253,
+      -0.20179644
     ],
     "relational|entity_1|coverage_low": [
-      -0.28936521,
-      2.34999957,
-      -0.59216526,
-      -0.30594639
+      -0.26699906,
+      2.3499997,
+      -0.59096977,
+      -0.30089328
     ],
     "relational|entity_1|coverage_high": [
-      -0.19366366,
-      2.34999915,
-      -0.49661598,
-      -0.24220197
+      -0.37883275,
+      2.35,
+      -0.73391424,
+      -0.39999012
     ],
     "hybrid|entity_0|coverage_low": [
-      -0.30820156,
-      -0.40044677,
+      -0.31286459,
+      -0.40331555,
       2.05,
-      -0.46423036
+      -0.46478687
     ],
     "hybrid|entity_0|coverage_high": [
-      -0.30820156,
-      -0.40044677,
+      -0.31286459,
+      -0.40331555,
       2.05,
-      -0.46423036
+      -0.46478687
     ],
     "hybrid|entity_1|coverage_low": [
-      -0.30820156,
-      -0.40044677,
+      -0.31286459,
+      -0.40331555,
       2.05,
-      -0.46423036
+      -0.46478687
     ],
     "hybrid|entity_1|coverage_high": [
-      -0.30820156,
-      -0.40044677,
+      -0.31286459,
+      -0.40331555,
       2.05,
-      -0.46423036
+      -0.46478687
     ],
     "unknown|entity_0|coverage_low": [
-      -0.46511418,
-      -0.48152654,
-      -0.82371338,
+      -0.46743991,
+      -0.48679524,
+      -0.82484775,
       1.9
     ],
     "unknown|entity_0|coverage_high": [
-      -0.46511418,
-      -0.48152654,
-      -0.82371338,
+      -0.46743991,
+      -0.48679524,
+      -0.82484775,
       1.9
     ],
     "unknown|entity_1|coverage_low": [
-      -0.46511418,
-      -0.48152654,
-      -0.82371338,
+      -0.46743991,
+      -0.48679524,
+      -0.82484775,
       1.9
     ],
     "unknown|entity_1|coverage_high": [
-      -0.46511418,
-      -0.48152654,
-      -0.82371338,
+      -0.46743991,
+      -0.48679524,
+      -0.82484775,
       1.9
     ]
   },
   "state_visits": {
-    "relational|entity_0|coverage_high": 480,
+    "relational|entity_1|coverage_high": 480,
     "hybrid|entity_1|coverage_high": 640,
+    "relational|entity_0|coverage_high": 160,
     "unknown|entity_0|coverage_high": 640,
-    "semantic|entity_1|coverage_high": 320,
-    "relational|entity_1|coverage_high": 160,
-    "semantic|entity_0|coverage_high": 320
+    "semantic|entity_1|coverage_high": 640
   },
   "post_retrieval": {
     "states": [
@@ -151,13 +150,13 @@
     "q_values": {
       "context_found": [
         1.5,
-        -0.4995225,
+        -0.4996519,
         -0.49919135
       ],
       "context_weak": [
         -0.81469798,
         0.04053858,
-        0.49148693
+        0.49148692
       ],
       "context_empty": [
         -0.87842335,
@@ -177,7 +176,7 @@
       "state": "semantic|entity_0|coverage_high",
       "action": "use_vector",
       "q_value": 2.35,
-      "observed_during_training": true
+      "observed_during_training": false
     },
     {
       "state": "semantic|entity_1|coverage_low",
@@ -194,25 +193,25 @@
     {
       "state": "relational|entity_0|coverage_low",
       "action": "use_graph",
-      "q_value": 2.34999957,
+      "q_value": 2.3499997,
       "observed_during_training": false
     },
     {
       "state": "relational|entity_0|coverage_high",
       "action": "use_graph",
-      "q_value": 2.35,
+      "q_value": 2.34999939,
       "observed_during_training": true
     },
     {
       "state": "relational|entity_1|coverage_low",
       "action": "use_graph",
-      "q_value": 2.34999957,
+      "q_value": 2.3499997,
       "observed_during_training": false
     },
     {
       "state": "relational|entity_1|coverage_high",
       "action": "use_graph",
-      "q_value": 2.34999915,
+      "q_value": 2.35,
       "observed_during_training": true
     },
     {

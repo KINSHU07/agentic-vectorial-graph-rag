@@ -1,11 +1,11 @@
 {
-  "genere_le": "2026-08-01T08:02:37+00:00",
+  "genere_le": "2026-12-27T21:28:39+00:00",
   "etape": "1 - ingestion, extraction, nettoyage",
   "version_pipeline": "1.1.0",
   "source": {
     "fichier": "these_vagues_froid.pdf",
-    "sha256": "323EFC33C26ED1E2460DD988393BAAB83D3155817AC63285791020D332BA961F",
-    "taille_octets": 47393943,
+    "sha256": "F2BBED688C3A08407B0ADC1EEA001BD3A84C925E489C23FD9B69CF9F3C40732C",
+    "taille_octets": 47394010,
     "pages": 206,
     "pages_attendues": 206,
     "pages_sans_couche_texte": [
@@ -105,7 +105,7 @@
     "lignes_entete_pied_supprimees": 166,
     "numeros_de_page_supprimes": 182,
     "numeros_de_ligne_de_marge_supprimes": 303,
-    "temps_execution_s": 2.22,
+    "temps_execution_s": 2.13,
     "acronymes_extraits": 25
   },
   "controles": {

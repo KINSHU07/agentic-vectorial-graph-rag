@@ -1,25 +1,25 @@
 {
-  "computed_at": "2026-08-01T09:11:38.846244+00:00",
+  "computed_at": "2026-12-27T21:37:05.193972+00:00",
   "split": "test",
   "questions": 8,
-  "routing_accuracy": 1.0,
-  "type_detection_accuracy": 1.0,
+  "routing_accuracy": 0.875,
+  "type_detection_accuracy": 0.875,
   "accuracy_by_type": {
     "hybrid": 1.0,
     "out_of_context": 1.0,
     "relational": 1.0,
-    "semantic": 1.0
+    "semantic": 0.5
   },
   "correct_abstention_rate": 1.0,
   "predictions": [
     {
       "question_id": "SEM_004",
       "question_type": "semantic",
-      "estimated_type": "semantic",
-      "state": "semantic|entity_0|coverage_high",
+      "estimated_type": "relational",
+      "state": "relational|entity_1|coverage_high",
       "expected_action": "use_vector",
-      "predicted_action": "use_vector",
-      "correct": true
+      "predicted_action": "use_graph",
+      "correct": false
     },
     {
       "question_id": "SEM_006",

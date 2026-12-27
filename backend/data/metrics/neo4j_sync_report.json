@@ -1,50 +1,54 @@
 {
   "connection_success": true,
-  "database_name": "neo4j",
-  "nodes_inserted": 66,
-  "relationships_inserted": 171,
-  "communities_inserted": 16,
+  "database_name": "78fb5230",
+  "nodes_inserted": 65,
+  "relationships_inserted": 169,
+  "communities_inserted": 17,
   "constraints_created": [
     "entity_name_unique"
   ],
   "verification_results": {
     "nodes": [
       {
-        "nodes": 66
+        "nodes": 65
       }
     ],
     "relationships": [
       {
-        "relationships": 171
+        "relationships": 169
       }
     ],
     "communities": [
       {
-        "community": 1,
-        "members": 18
+        "community": 13,
+        "members": 16
       },
       {
-        "community": 5,
-        "members": 15
+        "community": 9,
+        "members": 10
       },
       {
-        "community": 11,
-        "members": 9
-      },
-      {
-        "community": 3,
+        "community": 2,
         "members": 8
       },
       {
-        "community": 7,
+        "community": 12,
+        "members": 8
+      },
+      {
+        "community": 1,
+        "members": 7
+      },
+      {
+        "community": 6,
+        "members": 2
+      },
+      {
+        "community": 8,
         "members": 2
       },
       {
         "community": 10,
-        "members": 2
-      },
-      {
-        "community": 13,
         "members": 2
       },
       {
@@ -56,7 +60,7 @@
         "members": 1
       },
       {
-        "community": 2,
+        "community": 3,
         "members": 1
       },
       {
@@ -64,23 +68,23 @@
         "members": 1
       },
       {
-        "community": 6,
+        "community": 5,
         "members": 1
       },
       {
-        "community": 8,
+        "community": 7,
         "members": 1
       },
       {
-        "community": 9,
-        "members": 1
-      },
-      {
-        "community": 12,
+        "community": 11,
         "members": 1
       },
       {
         "community": 14,
+        "members": 1
+      },
+      {
+        "community": 16,
         "members": 1
       }
     ],
@@ -88,7 +92,7 @@
       {
         "source": "AA",
         "type": "INFLUENCES",
-        "target": "conditions hivernales severes aux moyennes latitudes",
+        "target": "severe winter conditions in the midlatitudes",
         "page_pdf": 53
       },
       {
@@ -207,6 +211,6 @@
       }
     ]
   },
-  "sync_duration_seconds": 2.126132,
-  "synced_at": "2026-08-01T09:15:30.478746+00:00"
+  "sync_duration_seconds": 1.635768,
+  "synced_at": "2026-12-27T21:37:06.833016+00:00"
 }

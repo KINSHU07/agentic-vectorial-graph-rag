@@ -1,5 +1,5 @@
 {
-  "computed_at": "2026-08-01T08:56:18.644730+00:00",
+  "computed_at": "2026-12-27T21:37:02.470586+00:00",
   "source": "validated corpus chunks + author acronym gazetteer + verified evaluation annotations",
   "nodes": [
     {
@@ -21,10 +21,10 @@
         120,
         125
       ],
-      "community_id": 1,
-      "degree_centrality": 0.09230769,
-      "betweenness_centrality": 0.02395488,
-      "closeness_centrality": 0.3358042,
+      "community_id": 9,
+      "degree_centrality": 0.09375,
+      "betweenness_centrality": 0.02521138,
+      "closeness_centrality": 0.34265351,
       "verified_from_eval": true
     },
     {
@@ -44,10 +44,10 @@
         89,
         125
       ],
-      "community_id": 1,
-      "degree_centrality": 0.03076923,
+      "community_id": 9,
+      "degree_centrality": 0.03125,
       "betweenness_centrality": 0.0,
-      "closeness_centrality": 0.32120401,
+      "closeness_centrality": 0.3282563,
       "verified_from_eval": false
     },
     {
@@ -82,10 +82,10 @@
         24,
         79
       ],
-      "community_id": 5,
-      "degree_centrality": 0.01538462,
+      "community_id": 1,
+      "degree_centrality": 0.015625,
       "betweenness_centrality": 0.0,
-      "closeness_centrality": 0.19339509,
+      "closeness_centrality": 0.19929847,
       "verified_from_eval": false
     },
     {
@@ -100,10 +100,10 @@
         21,
         59
       ],
-      "community_id": 1,
-      "degree_centrality": 0.03076923,
+      "community_id": 2,
+      "degree_centrality": 0.03125,
       "betweenness_centrality": 0.0,
-      "closeness_centrality": 0.2619749,
+      "closeness_centrality": 0.26939655,
       "verified_from_eval": false
     },
     {
@@ -117,7 +117,7 @@
       "pages_pdf": [
         53
       ],
-      "community_id": 2,
+      "community_id": 3,
       "degree_centrality": 0.0,
       "betweenness_centrality": 0.0,
       "closeness_centrality": 0.0,
@@ -137,10 +137,10 @@
         26,
         69
       ],
-      "community_id": 1,
-      "degree_centrality": 0.03076923,
+      "community_id": 9,
+      "degree_centrality": 0.03125,
       "betweenness_centrality": 0.0,
-      "closeness_centrality": 0.31843501,
+      "closeness_centrality": 0.32552083,
       "verified_from_eval": false
     },
     {
@@ -157,10 +157,10 @@
         53,
         61
       ],
-      "community_id": 3,
-      "degree_centrality": 0.01538462,
+      "community_id": 12,
+      "degree_centrality": 0.015625,
       "betweenness_centrality": 0.0,
-      "closeness_centrality": 0.26384615,
+      "closeness_centrality": 0.27126736,
       "verified_from_eval": false
     },
     {
@@ -176,10 +176,10 @@
         24,
         25
       ],
-      "community_id": 3,
-      "degree_centrality": 0.01538462,
+      "community_id": 12,
+      "degree_centrality": 0.015625,
       "betweenness_centrality": 0.0,
-      "closeness_centrality": 0.26384615,
+      "closeness_centrality": 0.27126736,
       "verified_from_eval": false
     },
     {
@@ -222,10 +222,10 @@
         125,
         175
       ],
-      "community_id": 3,
-      "degree_centrality": 0.23076923,
-      "betweenness_centrality": 0.05655597,
-      "closeness_centrality": 0.40150502,
+      "community_id": 12,
+      "degree_centrality": 0.234375,
+      "betweenness_centrality": 0.05934346,
+      "closeness_centrality": 0.41118421,
       "verified_from_eval": false
     },
     {
@@ -275,10 +275,10 @@
         204,
         205
       ],
-      "community_id": 11,
-      "degree_centrality": 0.15384615,
-      "betweenness_centrality": 0.00394188,
-      "closeness_centrality": 0.38080888,
+      "community_id": 13,
+      "degree_centrality": 0.15625,
+      "betweenness_centrality": 0.00406702,
+      "closeness_centrality": 0.390625,
       "verified_from_eval": false
     },
     {
@@ -296,10 +296,10 @@
         144,
         147
       ],
-      "community_id": 1,
-      "degree_centrality": 0.01538462,
+      "community_id": 9,
+      "degree_centrality": 0.015625,
       "betweenness_centrality": 0.0,
-      "closeness_centrality": 0.31571335,
+      "closeness_centrality": 0.32283058,
       "verified_from_eval": false
     },
     {
@@ -315,10 +315,10 @@
         18,
         36
       ],
-      "community_id": 5,
-      "degree_centrality": 0.01538462,
+      "community_id": 1,
+      "degree_centrality": 0.015625,
       "betweenness_centrality": 0.0,
-      "closeness_centrality": 0.25474801,
+      "closeness_centrality": 0.26216443,
       "verified_from_eval": false
     },
     {
@@ -391,10 +391,10 @@
         145,
         147
       ],
-      "community_id": 1,
-      "degree_centrality": 0.47692308,
-      "betweenness_centrality": 0.22304753,
-      "closeness_centrality": 0.53534002,
+      "community_id": 9,
+      "degree_centrality": 0.484375,
+      "betweenness_centrality": 0.23396556,
+      "closeness_centrality": 0.54253472,
       "verified_from_eval": false
     },
     {
@@ -457,10 +457,10 @@
         147,
         175
       ],
-      "community_id": 11,
-      "degree_centrality": 0.30769231,
-      "betweenness_centrality": 0.03731467,
-      "closeness_centrality": 0.45603039,
+      "community_id": 1,
+      "degree_centrality": 0.3125,
+      "betweenness_centrality": 0.03867445,
+      "closeness_centrality": 0.46502976,
       "verified_from_eval": false
     },
     {
@@ -479,10 +479,10 @@
         105,
         108
       ],
-      "community_id": 3,
-      "degree_centrality": 0.03076923,
+      "community_id": 12,
+      "degree_centrality": 0.03125,
       "betweenness_centrality": 0.0,
-      "closeness_centrality": 0.29550769,
+      "closeness_centrality": 0.30517578,
       "verified_from_eval": false
     },
     {
@@ -527,10 +527,10 @@
         122,
         126
       ],
-      "community_id": 5,
-      "degree_centrality": 0.09230769,
-      "betweenness_centrality": 0.00253396,
-      "closeness_centrality": 0.34521927,
+      "community_id": 13,
+      "degree_centrality": 0.078125,
+      "betweenness_centrality": 0.0,
+      "closeness_centrality": 0.35191441,
       "verified_from_eval": false
     },
     {
@@ -547,10 +547,10 @@
         76,
         89
       ],
-      "community_id": 1,
-      "degree_centrality": 0.06153846,
+      "community_id": 2,
+      "degree_centrality": 0.0625,
       "betweenness_centrality": 0.0,
-      "closeness_centrality": 0.3358042,
+      "closeness_centrality": 0.34265351,
       "verified_from_eval": false
     },
     {
@@ -568,10 +568,10 @@
         36,
         79
       ],
-      "community_id": 5,
-      "degree_centrality": 0.03076923,
-      "betweenness_centrality": 0.02307692,
-      "closeness_centrality": 0.25831092,
+      "community_id": 1,
+      "degree_centrality": 0.03125,
+      "betweenness_centrality": 0.02430556,
+      "closeness_centrality": 0.26573129,
       "verified_from_eval": false
     },
     {
@@ -585,11 +585,26 @@
       "pages_pdf": [
         53
       ],
-      "community_id": 6,
+      "community_id": 5,
       "degree_centrality": 0.0,
       "betweenness_centrality": 0.0,
       "closeness_centrality": 0.0,
       "verified_from_eval": false
+    },
+    {
+      "name": "January 1963 sudden stratospheric warming",
+      "label": "January 1963 sudden stratospheric warming",
+      "entity_type": "Period",
+      "aliases": [
+        "January 1963 sudden stratospheric warming"
+      ],
+      "occurrence_count": 0,
+      "pages_pdf": [],
+      "community_id": 6,
+      "degree_centrality": 0.015625,
+      "betweenness_centrality": 0.0,
+      "closeness_centrality": 0.015625,
+      "verified_from_eval": true
     },
     {
       "name": "NAO",
@@ -617,26 +632,11 @@
         108,
         125
       ],
-      "community_id": 1,
-      "degree_centrality": 0.2,
-      "betweenness_centrality": 0.03032069,
-      "closeness_centrality": 0.39296236,
+      "community_id": 2,
+      "degree_centrality": 0.203125,
+      "betweenness_centrality": 0.03235189,
+      "closeness_centrality": 0.40270619,
       "verified_from_eval": false
-    },
-    {
-      "name": "NAO negative et courant-jet scinde et deplace vers le sud",
-      "label": "NAO negative et courant-jet scinde et deplace vers le sud",
-      "entity_type": "AtmosphericPattern",
-      "aliases": [
-        "NAO negative et courant-jet scinde et deplace vers le sud"
-      ],
-      "occurrence_count": 0,
-      "pages_pdf": [],
-      "community_id": 11,
-      "degree_centrality": 0.01538462,
-      "betweenness_centrality": 0.0,
-      "closeness_centrality": 0.26767001,
-      "verified_from_eval": true
     },
     {
       "name": "NAO+, NAO-, Atlantic ridge, Scandinavian Blocking",
@@ -647,10 +647,10 @@
       ],
       "occurrence_count": 0,
       "pages_pdf": [],
-      "community_id": 7,
-      "degree_centrality": 0.01538462,
+      "community_id": 8,
+      "degree_centrality": 0.015625,
       "betweenness_centrality": 0.0,
-      "closeness_centrality": 0.01538462,
+      "closeness_centrality": 0.015625,
       "verified_from_eval": true
     },
     {
@@ -668,10 +668,10 @@
         59,
         89
       ],
-      "community_id": 1,
-      "degree_centrality": 0.04615385,
-      "betweenness_centrality": 0.00349817,
-      "closeness_centrality": 0.32402159,
+      "community_id": 2,
+      "degree_centrality": 0.046875,
+      "betweenness_centrality": 0.00360922,
+      "closeness_centrality": 0.33103814,
       "verified_from_eval": false
     },
     {
@@ -687,11 +687,41 @@
         17,
         21
       ],
-      "community_id": 8,
+      "community_id": 7,
       "degree_centrality": 0.0,
       "betweenness_centrality": 0.0,
       "closeness_centrality": 0.0,
       "verified_from_eval": false
+    },
+    {
+      "name": "North Atlantic blocking (Greenland or Scandinavia)",
+      "label": "North Atlantic blocking (Greenland or Scandinavia)",
+      "entity_type": "Location",
+      "aliases": [
+        "North Atlantic blocking (Greenland or Scandinavia)"
+      ],
+      "occurrence_count": 0,
+      "pages_pdf": [],
+      "community_id": 10,
+      "degree_centrality": 0.015625,
+      "betweenness_centrality": 0.0,
+      "closeness_centrality": 0.015625,
+      "verified_from_eval": true
+    },
+    {
+      "name": "North Atlantic winter circulation",
+      "label": "North Atlantic winter circulation",
+      "entity_type": "Period",
+      "aliases": [
+        "North Atlantic winter circulation"
+      ],
+      "occurrence_count": 0,
+      "pages_pdf": [],
+      "community_id": 8,
+      "degree_centrality": 0.015625,
+      "betweenness_centrality": 0.0,
+      "closeness_centrality": 0.015625,
+      "verified_from_eval": true
     },
     {
       "name": "QBO",
@@ -707,10 +737,10 @@
         69,
         144
       ],
-      "community_id": 1,
-      "degree_centrality": 0.04615385,
+      "community_id": 9,
+      "degree_centrality": 0.046875,
       "betweenness_centrality": 0.0,
-      "closeness_centrality": 0.32120401,
+      "closeness_centrality": 0.3282563,
       "verified_from_eval": false
     },
     {
@@ -727,10 +757,10 @@
         22,
         23
       ],
-      "community_id": 1,
-      "degree_centrality": 0.07692308,
-      "betweenness_centrality": 0.02307692,
-      "closeness_centrality": 0.33277893,
+      "community_id": 2,
+      "degree_centrality": 0.078125,
+      "betweenness_centrality": 0.02430556,
+      "closeness_centrality": 0.33967391,
       "verified_from_eval": true
     },
     {
@@ -771,10 +801,10 @@
         194,
         195
       ],
-      "community_id": 3,
-      "degree_centrality": 0.10769231,
-      "betweenness_centrality": 0.00034054,
-      "closeness_centrality": 0.32120401,
+      "community_id": 12,
+      "degree_centrality": 0.109375,
+      "betweenness_centrality": 0.00035136,
+      "closeness_centrality": 0.33103814,
       "verified_from_eval": false
     },
     {
@@ -792,10 +822,10 @@
         30,
         69
       ],
-      "community_id": 1,
-      "degree_centrality": 0.04615385,
+      "community_id": 9,
+      "degree_centrality": 0.046875,
       "betweenness_centrality": 0.0,
-      "closeness_centrality": 0.32120401,
+      "closeness_centrality": 0.3282563,
       "verified_from_eval": false
     },
     {
@@ -906,25 +936,48 @@
         204,
         205
       ],
-      "community_id": 5,
-      "degree_centrality": 0.33846154,
-      "betweenness_centrality": 0.07593782,
-      "closeness_centrality": 0.46173077,
+      "community_id": 13,
+      "degree_centrality": 0.34375,
+      "betweenness_centrality": 0.09246005,
+      "closeness_centrality": 0.47637195,
       "verified_from_eval": true
     },
     {
-      "name": "Scandinavian Blocking et NAO negative",
-      "label": "Scandinavian Blocking et NAO negative",
+      "name": "SWG results",
+      "label": "SWG results",
+      "entity_type": "Method",
+      "aliases": [
+        "SWG results"
+      ],
+      "occurrence_count": 7,
+      "pages_pdf": [
+        39,
+        43,
+        63,
+        104,
+        122,
+        123,
+        125
+      ],
+      "community_id": 13,
+      "degree_centrality": 0.0625,
+      "betweenness_centrality": 0.02430556,
+      "closeness_centrality": 0.3125,
+      "verified_from_eval": true
+    },
+    {
+      "name": "Scandinavian Blocking and negative NAO",
+      "label": "Scandinavian Blocking and negative NAO",
       "entity_type": "AtmosphericPattern",
       "aliases": [
-        "Scandinavian Blocking et NAO negative"
+        "Scandinavian Blocking and negative NAO"
       ],
       "occurrence_count": 0,
       "pages_pdf": [],
       "community_id": 10,
-      "degree_centrality": 0.01538462,
+      "degree_centrality": 0.015625,
       "betweenness_centrality": 0.0,
-      "closeness_centrality": 0.01538462,
+      "closeness_centrality": 0.015625,
       "verified_from_eval": true
     },
     {
@@ -941,9 +994,9 @@
         38
       ],
       "community_id": 1,
-      "degree_centrality": 0.06153846,
+      "degree_centrality": 0.0625,
       "betweenness_centrality": 0.0,
-      "closeness_centrality": 0.32688904,
+      "closeness_centrality": 0.33967391,
       "verified_from_eval": false
     },
     {
@@ -958,7 +1011,7 @@
       "pages_pdf": [
         29
       ],
-      "community_id": 9,
+      "community_id": 11,
       "degree_centrality": 0.0,
       "betweenness_centrality": 0.0,
       "closeness_centrality": 0.0,
@@ -986,10 +1039,10 @@
         108,
         120
       ],
-      "community_id": 3,
-      "degree_centrality": 0.16923077,
-      "betweenness_centrality": 0.02509039,
-      "closeness_centrality": 0.37692308,
+      "community_id": 12,
+      "degree_centrality": 0.171875,
+      "betweenness_centrality": 0.02638294,
+      "closeness_centrality": 0.38675743,
       "verified_from_eval": true
     },
     {
@@ -1004,10 +1057,10 @@
       "pages_pdf": [
         19
       ],
-      "community_id": 11,
-      "degree_centrality": 0.01538462,
+      "community_id": 13,
+      "degree_centrality": 0.015625,
       "betweenness_centrality": 0.0,
-      "closeness_centrality": 0.24462557,
+      "closeness_centrality": 0.25201613,
       "verified_from_eval": false
     },
     {
@@ -1041,10 +1094,10 @@
         107,
         123
       ],
-      "community_id": 1,
-      "degree_centrality": 0.21538462,
-      "betweenness_centrality": 0.01492359,
-      "closeness_centrality": 0.40591716,
+      "community_id": 2,
+      "degree_centrality": 0.21875,
+      "betweenness_centrality": 0.0162849,
+      "closeness_centrality": 0.41555851,
       "verified_from_eval": false
     },
     {
@@ -1102,10 +1155,10 @@
         194,
         195
       ],
-      "community_id": 3,
-      "degree_centrality": 0.16923077,
-      "betweenness_centrality": 0.00361009,
-      "closeness_centrality": 0.38882591,
+      "community_id": 12,
+      "degree_centrality": 0.171875,
+      "betweenness_centrality": 0.0037247,
+      "closeness_centrality": 0.39859694,
       "verified_from_eval": false
     },
     {
@@ -1162,29 +1215,11 @@
         124,
         145
       ],
-      "community_id": 5,
-      "degree_centrality": 0.23076923,
-      "betweenness_centrality": 0.02321405,
-      "closeness_centrality": 0.41042735,
+      "community_id": 13,
+      "degree_centrality": 0.234375,
+      "betweenness_centrality": 0.02674906,
+      "closeness_centrality": 0.42459239,
       "verified_from_eval": false
-    },
-    {
-      "name": "analogues de circulation",
-      "label": "analogues de circulation",
-      "entity_type": "AtmosphericPattern",
-      "aliases": [
-        "analogues de circulation"
-      ],
-      "occurrence_count": 3,
-      "pages_pdf": [
-        7,
-        48
-      ],
-      "community_id": 5,
-      "degree_centrality": 0.03076923,
-      "betweenness_centrality": 0.0,
-      "closeness_centrality": 0.29085403,
-      "verified_from_eval": true
     },
     {
       "name": "analogues of circulation",
@@ -1205,11 +1240,11 @@
         56,
         94
       ],
-      "community_id": 5,
-      "degree_centrality": 0.03076923,
+      "community_id": 13,
+      "degree_centrality": 0.03125,
       "betweenness_centrality": 0.0,
-      "closeness_centrality": 0.29085403,
-      "verified_from_eval": false
+      "closeness_centrality": 0.30048077,
+      "verified_from_eval": true
     },
     {
       "name": "atmospheric circulation",
@@ -1258,25 +1293,25 @@
         122,
         123
       ],
-      "community_id": 5,
-      "degree_centrality": 0.27692308,
-      "betweenness_centrality": 0.02913925,
-      "closeness_centrality": 0.43974359,
+      "community_id": 13,
+      "degree_centrality": 0.28125,
+      "betweenness_centrality": 0.03067607,
+      "closeness_centrality": 0.44899425,
       "verified_from_eval": false
     },
     {
-      "name": "blocage sur l'Atlantique Nord (Groenland ou Scandinavie)",
-      "label": "blocage sur l'Atlantique Nord (Groenland ou Scandinavie)",
-      "entity_type": "Concept",
+      "name": "classical daily NAO index",
+      "label": "classical daily NAO index",
+      "entity_type": "AtmosphericPattern",
       "aliases": [
-        "blocage sur l'Atlantique Nord (Groenland ou Scandinavie)"
+        "classical daily NAO index"
       ],
       "occurrence_count": 0,
       "pages_pdf": [],
-      "community_id": 10,
-      "degree_centrality": 0.01538462,
+      "community_id": 12,
+      "degree_centrality": 0.015625,
       "betweenness_centrality": 0.0,
-      "closeness_centrality": 0.01538462,
+      "closeness_centrality": 0.26041667,
       "verified_from_eval": true
     },
     {
@@ -1320,10 +1355,10 @@
         124,
         125
       ],
-      "community_id": 5,
-      "degree_centrality": 0.15384615,
-      "betweenness_centrality": 0.06844284,
-      "closeness_centrality": 0.38080888,
+      "community_id": 1,
+      "degree_centrality": 0.15625,
+      "betweenness_centrality": 0.07204861,
+      "closeness_centrality": 0.390625,
       "verified_from_eval": false
     },
     {
@@ -1343,26 +1378,11 @@
         72,
         99
       ],
-      "community_id": 11,
-      "degree_centrality": 0.09230769,
-      "betweenness_centrality": 0.02307692,
-      "closeness_centrality": 0.35862584,
+      "community_id": 13,
+      "degree_centrality": 0.09375,
+      "betweenness_centrality": 0.02430556,
+      "closeness_centrality": 0.36851415,
       "verified_from_eval": false
-    },
-    {
-      "name": "conditions hivernales severes aux moyennes latitudes",
-      "label": "conditions hivernales severes aux moyennes latitudes",
-      "entity_type": "Concept",
-      "aliases": [
-        "conditions hivernales severes aux moyennes latitudes"
-      ],
-      "occurrence_count": 0,
-      "pages_pdf": [],
-      "community_id": 1,
-      "degree_centrality": 0.01538462,
-      "betweenness_centrality": 0.0,
-      "closeness_centrality": 0.23378773,
-      "verified_from_eval": true
     },
     {
       "name": "dynamical adjustment",
@@ -1378,10 +1398,10 @@
         75,
         79
       ],
-      "community_id": 5,
-      "degree_centrality": 0.03076923,
+      "community_id": 9,
+      "degree_centrality": 0.03125,
       "betweenness_centrality": 0.0,
-      "closeness_centrality": 0.31843501,
+      "closeness_centrality": 0.32552083,
       "verified_from_eval": false
     },
     {
@@ -1408,10 +1428,10 @@
         90,
         145
       ],
-      "community_id": 11,
-      "degree_centrality": 0.09230769,
+      "community_id": 13,
+      "degree_centrality": 0.09375,
       "betweenness_centrality": 0.0,
-      "closeness_centrality": 0.35517751,
+      "closeness_centrality": 0.36507009,
       "verified_from_eval": false
     },
     {
@@ -1437,28 +1457,27 @@
         122,
         126
       ],
-      "community_id": 5,
-      "degree_centrality": 0.13846154,
-      "betweenness_centrality": 0.00489698,
-      "closeness_centrality": 0.36572734,
+      "community_id": 13,
+      "degree_centrality": 0.125,
+      "betweenness_centrality": 0.00059524,
+      "closeness_centrality": 0.37202381,
       "verified_from_eval": false
     },
     {
-      "name": "ensemble boosting de Gessner et al. (2021)",
-      "label": "ensemble boosting de Gessner et al. (2021)",
+      "name": "ensemble boosting by Gessner et al. (2021)",
+      "label": "ensemble boosting by Gessner et al. (2021)",
       "entity_type": "Method",
       "aliases": [
-        "ensemble boosting de Gessner et al. (2021)"
+        "ensemble boosting by Gessner et al. (2021)"
       ],
-      "occurrence_count": 2,
+      "occurrence_count": 1,
       "pages_pdf": [
-        84,
-        126
+        122
       ],
-      "community_id": 5,
-      "degree_centrality": 0.04615385,
+      "community_id": 13,
+      "degree_centrality": 0.015625,
       "betweenness_centrality": 0.0,
-      "closeness_centrality": 0.29316239,
+      "closeness_centrality": 0.29818702,
       "verified_from_eval": true
     },
     {
@@ -1498,26 +1517,11 @@
         145,
         147
       ],
-      "community_id": 5,
-      "degree_centrality": 0.21538462,
-      "betweenness_centrality": 0.01216174,
-      "closeness_centrality": 0.41042735,
+      "community_id": 13,
+      "degree_centrality": 0.234375,
+      "betweenness_centrality": 0.02567496,
+      "closeness_centrality": 0.42925824,
       "verified_from_eval": false
-    },
-    {
-      "name": "indice NAO quotidien classique",
-      "label": "indice NAO quotidien classique",
-      "entity_type": "AtmosphericPattern",
-      "aliases": [
-        "indice NAO quotidien classique"
-      ],
-      "occurrence_count": 0,
-      "pages_pdf": [],
-      "community_id": 3,
-      "degree_centrality": 0.01538462,
-      "betweenness_centrality": 0.0,
-      "closeness_centrality": 0.25300316,
-      "verified_from_eval": true
     },
     {
       "name": "jet stream",
@@ -1535,26 +1539,11 @@
         69,
         89
       ],
-      "community_id": 1,
-      "degree_centrality": 0.12307692,
-      "betweenness_centrality": 0.00660256,
-      "closeness_centrality": 0.35517751,
+      "community_id": 2,
+      "degree_centrality": 0.125,
+      "betweenness_centrality": 0.00681217,
+      "closeness_centrality": 0.36168981,
       "verified_from_eval": false
-    },
-    {
-      "name": "la circulation hivernale en Atlantique Nord",
-      "label": "la circulation hivernale en Atlantique Nord",
-      "entity_type": "AtmosphericPattern",
-      "aliases": [
-        "la circulation hivernale en Atlantique Nord"
-      ],
-      "occurrence_count": 0,
-      "pages_pdf": [],
-      "community_id": 7,
-      "degree_centrality": 0.01538462,
-      "betweenness_centrality": 0.0,
-      "closeness_centrality": 0.01538462,
-      "verified_from_eval": true
     },
     {
       "name": "merged jet",
@@ -1568,7 +1557,7 @@
         20,
         21
       ],
-      "community_id": 12,
+      "community_id": 14,
       "degree_centrality": 0.0,
       "betweenness_centrality": 0.0,
       "closeness_centrality": 0.0,
@@ -1585,10 +1574,10 @@
       "pages_pdf": [
         21
       ],
-      "community_id": 11,
-      "degree_centrality": 0.01538462,
+      "community_id": 15,
+      "degree_centrality": 0.015625,
       "betweenness_centrality": 0.0,
-      "closeness_centrality": 0.20075251,
+      "closeness_centrality": 0.20667989,
       "verified_from_eval": true
     },
     {
@@ -1607,40 +1596,74 @@
         61,
         122
       ],
-      "community_id": 5,
-      "degree_centrality": 0.06153846,
+      "community_id": 1,
+      "degree_centrality": 0.0625,
       "betweenness_centrality": 0.0,
-      "closeness_centrality": 0.3358042,
+      "closeness_centrality": 0.34877232,
       "verified_from_eval": false
     },
     {
-      "name": "nombre d'analogues K",
-      "label": "nombre d'analogues K",
-      "entity_type": "Concept",
+      "name": "most intense cold spells in Western Europe and France",
+      "label": "most intense cold spells in Western Europe and France",
+      "entity_type": "Location",
       "aliases": [
-        "nombre d'analogues K"
+        "most intense cold spells in Western Europe and France"
+      ],
+      "occurrence_count": 0,
+      "pages_pdf": [],
+      "community_id": 2,
+      "degree_centrality": 0.015625,
+      "betweenness_centrality": 0.0,
+      "closeness_centrality": 0.23818598,
+      "verified_from_eval": true
+    },
+    {
+      "name": "negative NAO and a split, southward-shifted jet stream",
+      "label": "negative NAO and a split, southward-shifted jet stream",
+      "entity_type": "AtmosphericPattern",
+      "aliases": [
+        "negative NAO and a split, southward-shifted jet stream"
       ],
       "occurrence_count": 0,
       "pages_pdf": [],
       "community_id": 13,
-      "degree_centrality": 0.01538462,
+      "degree_centrality": 0.015625,
       "betweenness_centrality": 0.0,
-      "closeness_centrality": 0.01538462,
+      "closeness_centrality": 0.27508803,
       "verified_from_eval": true
     },
     {
-      "name": "phase negative de la NAO",
-      "label": "phase negative de la NAO",
+      "name": "negative NAO phase",
+      "label": "negative NAO phase",
       "entity_type": "AtmosphericPattern",
       "aliases": [
-        "phase negative de la NAO"
+        "negative NAO phase"
       ],
-      "occurrence_count": 0,
-      "pages_pdf": [],
-      "community_id": 11,
-      "degree_centrality": 0.03076923,
-      "betweenness_centrality": 0.02307692,
-      "closeness_centrality": 0.27160633,
+      "occurrence_count": 1,
+      "pages_pdf": [
+        53
+      ],
+      "community_id": 15,
+      "degree_centrality": 0.03125,
+      "betweenness_centrality": 0.02430556,
+      "closeness_centrality": 0.27901786,
+      "verified_from_eval": true
+    },
+    {
+      "name": "number of analogues K",
+      "label": "number of analogues K",
+      "entity_type": "Concept",
+      "aliases": [
+        "number of analogues K"
+      ],
+      "occurrence_count": 1,
+      "pages_pdf": [
+        123
+      ],
+      "community_id": 13,
+      "degree_centrality": 0.015625,
+      "betweenness_centrality": 0.0,
+      "closeness_centrality": 0.22449713,
       "verified_from_eval": true
     },
     {
@@ -1657,27 +1680,25 @@
         27,
         69
       ],
-      "community_id": 1,
-      "degree_centrality": 0.04615385,
+      "community_id": 9,
+      "degree_centrality": 0.046875,
       "betweenness_centrality": 0.0,
-      "closeness_centrality": 0.32120401,
+      "closeness_centrality": 0.3282563,
       "verified_from_eval": false
     },
     {
-      "name": "resultats du SWG",
-      "label": "resultats du SWG",
-      "entity_type": "Method",
+      "name": "severe winter conditions in the midlatitudes",
+      "label": "severe winter conditions in the midlatitudes",
+      "entity_type": "Period",
       "aliases": [
-        "resultats du SWG"
+        "severe winter conditions in the midlatitudes"
       ],
-      "occurrence_count": 1,
-      "pages_pdf": [
-        126
-      ],
-      "community_id": 13,
-      "degree_centrality": 0.01538462,
+      "occurrence_count": 0,
+      "pages_pdf": [],
+      "community_id": 9,
+      "degree_centrality": 0.015625,
       "betweenness_centrality": 0.0,
-      "closeness_centrality": 0.01538462,
+      "closeness_centrality": 0.23964724,
       "verified_from_eval": true
     },
     {
@@ -1691,55 +1712,25 @@
       "pages_pdf": [
         53
       ],
-      "community_id": 14,
+      "community_id": 16,
       "degree_centrality": 0.0,
       "betweenness_centrality": 0.0,
       "closeness_centrality": 0.0,
       "verified_from_eval": false
     },
     {
-      "name": "sudden stratospheric warming de janvier 1963",
-      "label": "sudden stratospheric warming de janvier 1963",
-      "entity_type": "Period",
-      "aliases": [
-        "sudden stratospheric warming de janvier 1963"
-      ],
-      "occurrence_count": 0,
-      "pages_pdf": [],
-      "community_id": 15,
-      "degree_centrality": 0.01538462,
-      "betweenness_centrality": 0.0,
-      "closeness_centrality": 0.01538462,
-      "verified_from_eval": true
-    },
-    {
-      "name": "vagues de froid les plus intenses en Europe de l'Ouest et en France",
-      "label": "vagues de froid les plus intenses en Europe de l'Ouest et en France",
+      "name": "weakened polar vortex and persistent anomalous conditions in Europe",
+      "label": "weakened polar vortex and persistent anomalous conditions in Europe",
       "entity_type": "Location",
       "aliases": [
-        "vagues de froid les plus intenses en Europe de l'Ouest et en France"
+        "weakened polar vortex and persistent anomalous conditions in Europe"
       ],
       "occurrence_count": 0,
       "pages_pdf": [],
-      "community_id": 1,
-      "degree_centrality": 0.01538462,
+      "community_id": 6,
+      "degree_centrality": 0.015625,
       "betweenness_centrality": 0.0,
-      "closeness_centrality": 0.23231737,
-      "verified_from_eval": true
-    },
-    {
-      "name": "vortex polaire affaibli et persistance des conditions anormales en Europe",
-      "label": "vortex polaire affaibli et persistance des conditions anormales en Europe",
-      "entity_type": "Location",
-      "aliases": [
-        "vortex polaire affaibli et persistance des conditions anormales en Europe"
-      ],
-      "occurrence_count": 0,
-      "pages_pdf": [],
-      "community_id": 15,
-      "degree_centrality": 0.01538462,
-      "betweenness_centrality": 0.0,
-      "closeness_centrality": 0.01538462,
+      "closeness_centrality": 0.015625,
       "verified_from_eval": true
     },
     {
@@ -1779,10 +1770,10 @@
         86,
         95
       ],
-      "community_id": 11,
-      "degree_centrality": 0.26153846,
-      "betweenness_centrality": 0.07610701,
-      "closeness_centrality": 0.41042735,
+      "community_id": 13,
+      "degree_centrality": 0.265625,
+      "betweenness_centrality": 0.08028283,
+      "closeness_centrality": 0.42002688,
       "verified_from_eval": true
     }
   ],
@@ -1790,7 +1781,7 @@
     {
       "relation_id": "verified_rel_001",
       "source": "SB",
-      "target": "vagues de froid les plus intenses en Europe de l'Ouest et en France",
+      "target": "most intense cold spells in Western Europe and France",
       "type": "CAUSES",
       "confidence": 0.95,
       "extraction_method": "verified_evaluation_annotation",
@@ -1803,7 +1794,7 @@
     {
       "relation_id": "verified_rel_002",
       "source": "NAO+, NAO-, Atlantic ridge, Scandinavian Blocking",
-      "target": "la circulation hivernale en Atlantique Nord",
+      "target": "North Atlantic winter circulation",
       "type": "ASSOCIATED_WITH",
       "confidence": 0.95,
       "extraction_method": "verified_evaluation_annotation",
@@ -1816,7 +1807,7 @@
     {
       "relation_id": "verified_rel_003",
       "source": "winter 1963",
-      "target": "phase negative de la NAO",
+      "target": "negative NAO phase",
       "type": "ASSOCIATED_WITH",
       "confidence": 0.95,
       "extraction_method": "verified_evaluation_annotation",
@@ -1829,7 +1820,7 @@
     {
       "relation_id": "verified_rel_004",
       "source": "merged jet configuration",
-      "target": "phase negative de la NAO",
+      "target": "negative NAO phase",
       "type": "ASSOCIATED_WITH",
       "confidence": 0.95,
       "extraction_method": "verified_evaluation_annotation",
@@ -1842,7 +1833,7 @@
     {
       "relation_id": "verified_rel_005",
       "source": "AA",
-      "target": "conditions hivernales severes aux moyennes latitudes",
+      "target": "severe winter conditions in the midlatitudes",
       "type": "INFLUENCES",
       "confidence": 0.95,
       "extraction_method": "verified_evaluation_annotation",
@@ -1854,8 +1845,8 @@
     },
     {
       "relation_id": "verified_rel_006",
-      "source": "sudden stratospheric warming de janvier 1963",
-      "target": "vortex polaire affaibli et persistance des conditions anormales en Europe",
+      "source": "January 1963 sudden stratospheric warming",
+      "target": "weakened polar vortex and persistent anomalous conditions in Europe",
       "type": "INFLUENCES",
       "confidence": 0.95,
       "extraction_method": "verified_evaluation_annotation",
@@ -1867,8 +1858,8 @@
     },
     {
       "relation_id": "verified_hyb_001",
-      "source": "Scandinavian Blocking et NAO negative",
-      "target": "blocage sur l'Atlantique Nord (Groenland ou Scandinavie)",
+      "source": "Scandinavian Blocking and negative NAO",
+      "target": "North Atlantic blocking (Greenland or Scandinavia)",
       "type": "ASSOCIATED_WITH",
       "confidence": 0.95,
       "extraction_method": "verified_evaluation_annotation",
@@ -1881,7 +1872,7 @@
     {
       "relation_id": "verified_hyb_002",
       "source": "winter 1963",
-      "target": "NAO negative et courant-jet scinde et deplace vers le sud",
+      "target": "negative NAO and a split, southward-shifted jet stream",
       "type": "ASSOCIATED_WITH",
       "confidence": 0.95,
       "extraction_method": "verified_evaluation_annotation",
@@ -1894,7 +1885,7 @@
     {
       "relation_id": "verified_hyb_003",
       "source": "WCC",
-      "target": "indice NAO quotidien classique",
+      "target": "classical daily NAO index",
       "type": "ASSOCIATED_WITH",
       "confidence": 0.95,
       "extraction_method": "verified_evaluation_annotation",
@@ -1907,7 +1898,7 @@
     {
       "relation_id": "verified_hyb_004",
       "source": "SWG",
-      "target": "analogues de circulation",
+      "target": "analogues of circulation",
       "type": "USES",
       "confidence": 0.95,
       "extraction_method": "verified_evaluation_annotation",
@@ -1920,7 +1911,7 @@
     {
       "relation_id": "verified_hyb_005",
       "source": "SWG",
-      "target": "ensemble boosting de Gessner et al. (2021)",
+      "target": "ensemble boosting by Gessner et al. (2021)",
       "type": "ASSOCIATED_WITH",
       "confidence": 0.95,
       "extraction_method": "verified_evaluation_annotation",
@@ -1932,8 +1923,8 @@
     },
     {
       "relation_id": "verified_hyb_006",
-      "source": "nombre d'analogues K",
-      "target": "resultats du SWG",
+      "source": "number of analogues K",
+      "target": "SWG results",
       "type": "INFLUENCES",
       "confidence": 0.95,
       "extraction_method": "verified_evaluation_annotation",
@@ -2556,6 +2547,19 @@
     },
     {
       "relation_id": "cooccur_0047",
+      "source": "SWG",
+      "target": "SWG results",
+      "type": "CO_OCCURS_WITH",
+      "confidence": 0.616355,
+      "extraction_method": "gazetteer_cooccurrence",
+      "occurrence_count": 7,
+      "page_pdf": 39,
+      "page_these": 24,
+      "chunk_id": "paragraph_based_00174",
+      "excerpt": "This section presents the general principle of the SWG and details the version specifically used in this thesis and its implementation. It also presents analyses and consolidation tests that I made to assess the validity of the SWG results. Most of the tests presented in this chapter are made using the ERA5 reanalysis "
+    },
+    {
+      "relation_id": "cooccur_0048",
       "source": "Western Europe",
       "target": "atmospheric circulation",
       "type": "CO_OCCURS_WITH",
@@ -2568,7 +2572,7 @@
       "excerpt": "The North Atlantic winter jet is eddy driven and usually well separated from the subtropical jet. But the co-occurrence of thermal and eddy-driven jet mechanisms can result in a single merged jet. The configuration, latitude, speed and meandering of the jet stream are linked to different planetary wave activities and c"
     },
     {
-      "relation_id": "cooccur_0048",
+      "relation_id": "cooccur_0049",
       "source": "CMIP6",
       "target": "Europe",
       "type": "CO_OCCURS_WITH",
@@ -2581,7 +2585,7 @@
       "excerpt": "Abstract. Cold extremes significantly impact society, causing excess mortality, strain on healthcare systems, and increased demand on the energy system. With global warming, these extremes are expected to decrease, as observed in various indicators. This study simulates extreme cold spells of 15 days using a Stochastic"
     },
     {
-      "relation_id": "cooccur_0049",
+      "relation_id": "cooccur_0050",
       "source": "CMIP6",
       "target": "SSP",
       "type": "CO_OCCURS_WITH",
@@ -2594,7 +2598,7 @@
       "excerpt": "The future evolution of climate under increasing greenhouse gas concentrations is generally assessed through general circulation models (GCMs), which model the atmosphere, ocean, cryosphere, and land surface, as well as their interactions. Many research institutes around the world develop their own GCMs. They collabora"
     },
     {
-      "relation_id": "cooccur_0050",
+      "relation_id": "cooccur_0051",
       "source": "CMIP6",
       "target": "WCC",
       "type": "CO_OCCURS_WITH",
@@ -2607,7 +2611,7 @@
       "excerpt": "To investigate whether models reproduce the same atmospheric dynamics leading to cold spells as in ERA5, we computed the WCC index for each model and scenario. In all 11 CMIP6 models, the daily winter temperature over France is significantly correlated with the WCC (p-value < 10-15), although the correlation is not as "
     },
     {
-      "relation_id": "cooccur_0051",
+      "relation_id": "cooccur_0052",
       "source": "CMIP6",
       "target": "atmospheric circulation",
       "type": "CO_OCCURS_WITH",
@@ -2620,7 +2624,7 @@
       "excerpt": "height difference between the centres of the Z500 dipole, computed over the 20 coldest 15-days cold spells in ERA5. I used this index first to assess how well CMIP6 models reproduce similar mechanisms to those observed over the historical period, and secondly to establish a causal link between the identified atmospheri"
     },
     {
-      "relation_id": "cooccur_0052",
+      "relation_id": "cooccur_0053",
       "source": "DJF",
       "target": "analogues",
       "type": "CO_OCCURS_WITH",
@@ -2633,7 +2637,7 @@
       "excerpt": "Figure 2.7: SWG climatology. Winter seasonal cycle time series, as computed from winters from 1951 to 2021 in ERA5 (red) or from SWG simulations (blue) initialized on December 1st of each winter (1000 simulations per winter). For both, the mean (solid lines), the median (dotted lines) and the 10th In the same way, ense"
     },
     {
-      "relation_id": "cooccur_0053",
+      "relation_id": "cooccur_0054",
       "source": "Europe",
       "target": "ensemble boosting",
       "type": "CO_OCCURS_WITH",
@@ -2646,7 +2650,7 @@
       "excerpt": "Le chapitre 3 explore l'évolution des hivers extrêmes dans le passé et le présent dans deux pays européens. Il présente également une étude comparative entre le SWG et la méthode d'ensemble boosting. Ce chapitre inclut deux articles publiés : un en tant que première autrice et un en tant que co-autrice."
     },
     {
-      "relation_id": "cooccur_0054",
+      "relation_id": "cooccur_0055",
       "source": "France",
       "target": "analogues",
       "type": "CO_OCCURS_WITH",
@@ -2659,7 +2663,7 @@
       "excerpt": "We now explore our second research question, namely whether a winter as cold as 1963 would still be possible in today's climate. Based on the statistical GEV analysis presented in Sect. 3.2, cold temperatures such as in winter 1963 would still be possible today, albeit very unlikely (best estimate of a 371-year return "
     },
     {
-      "relation_id": "cooccur_0055",
+      "relation_id": "cooccur_0056",
       "source": "NAO",
       "target": "SWG",
       "type": "CO_OCCURS_WITH",
@@ -2672,7 +2676,7 @@
       "excerpt": "Results are compared with SWG simulations putting the importance sampling over temperature (as in previous simulations), a simple NAO index (NAOi: computed between the two gridpoints closest to the stations located in Iceland and the Azores"
     },
     {
-      "relation_id": "cooccur_0056",
+      "relation_id": "cooccur_0057",
       "source": "WCC",
       "target": "atmospheric circulation",
       "type": "CO_OCCURS_WITH",
@@ -2685,7 +2689,7 @@
       "excerpt": "After analysing the atmospheric dynamics of extreme cold spells and its evolution between 1950 and 2100, we want to evaluate the role of the atmospheric circulation in triggering cold spells over France. To this end, we run simulations of the SWG, applying the importance sampling to WCC instead of temperature. We call "
     },
     {
-      "relation_id": "cooccur_0057",
+      "relation_id": "cooccur_0058",
       "source": "Europe",
       "target": "WCC",
       "type": "CO_OCCURS_WITH",
@@ -2698,7 +2702,7 @@
       "excerpt": "Z500 mean anomalies maps during the coldest 15-day cold spells in ERA5 show a dipole between Iceland and southwestern Europe. Therefore, to investigate the dynamics of cold spells in France, we compute a Western Europe Cold Circulation index (WCC), which characterizes this atmospheric pattern, by subtracting the mean o"
     },
     {
-      "relation_id": "cooccur_0058",
+      "relation_id": "cooccur_0059",
       "source": "France",
       "target": "cold wave",
       "type": "CO_OCCURS_WITH",
@@ -2711,7 +2715,7 @@
       "excerpt": "In France, Météo France considers that a cold wave occurs when the observed national mean temperature (computed through the national thermal indicator) is:"
     },
     {
-      "relation_id": "cooccur_0059",
+      "relation_id": "cooccur_0060",
       "source": "France",
       "target": "ensemble boosting",
       "type": "CO_OCCURS_WITH",
@@ -2724,7 +2728,7 @@
       "excerpt": "Section 3.3 displays a study in which I participated that raises a similar question about winter 1963 over Germany, and that uses both the ensemble boosting and the SWG with empirical importance sampling methods to answer it. I ran the SWG simulations for this paper and computed composite maps of TG90d, Z500 and albedo"
     },
     {
-      "relation_id": "cooccur_0060",
+      "relation_id": "cooccur_0061",
       "source": "NAO",
       "target": "Western Europe",
       "type": "CO_OCCURS_WITH",
@@ -2737,7 +2741,7 @@
       "excerpt": "The North Atlantic winter jet is eddy driven and usually well separated from the subtropical jet. But the co-occurrence of thermal and eddy-driven jet mechanisms can result in a single merged jet. The configuration, latitude, speed and meandering of the jet stream are linked to different planetary wave activities and c"
     },
     {
-      "relation_id": "cooccur_0061",
+      "relation_id": "cooccur_0062",
       "source": "Western Europe",
       "target": "winter 1963",
       "type": "CO_OCCURS_WITH",
@@ -2750,7 +2754,7 @@
       "excerpt": "In the NAO-regime, the Azores anticyclone is highly weakened and an anticyclone over Iceland replaces the usual low pressure there. A highly negative NAO index (i.e. a predominant NAO-weather regime) is usually associated with cold winters in Europe (Van Loon and Rogers 1978; Hurrell 1995). For instance, winter of 2009"
     },
     {
-      "relation_id": "cooccur_0062",
+      "relation_id": "cooccur_0063",
       "source": "analogues",
       "target": "extreme cold events",
       "type": "CO_OCCURS_WITH",
@@ -2763,7 +2767,7 @@
       "excerpt": "1. How does the SWG perform in the simulation of extreme cold events, and how does it compare to similar methods? Many rare event algorithms in climate science have been developed and applied to heatwaves, but very few have been applied to extreme cold events. Therefore, the first objective of this thesis is to adapt a"
     },
     {
-      "relation_id": "cooccur_0063",
+      "relation_id": "cooccur_0064",
       "source": "atmospheric circulation",
       "target": "winter 1963",
       "type": "CO_OCCURS_WITH",
@@ -2776,7 +2780,7 @@
       "excerpt": "Over the North Atlantic and Europe, a positive geopotential height anomaly prevailed over Iceland and western Scandinavia, and a negative anomaly stretched across the continent from the Atlantic coast off the Iberian Peninsula to western Russia (Greatbatch et al., 2015). At the surface, positive pressure anomalies over"
     },
     {
-      "relation_id": "cooccur_0064",
+      "relation_id": "cooccur_0065",
       "source": "CMIP6",
       "target": "Western Europe",
       "type": "CO_OCCURS_WITH",
@@ -2789,7 +2793,7 @@
       "excerpt": "Abstract. Cold extremes significantly impact society, causing excess mortality, strain on healthcare systems, and increased demand on the energy system. With global warming, these extremes are expected to decrease, as observed in various indicators. This study simulates extreme cold spells of 15 days using a Stochastic"
     },
     {
-      "relation_id": "cooccur_0065",
+      "relation_id": "cooccur_0066",
       "source": "CMIP6",
       "target": "analogues",
       "type": "CO_OCCURS_WITH",
@@ -2802,7 +2806,7 @@
       "excerpt": "Abstract. Cold extremes significantly impact society, causing excess mortality, strain on healthcare systems, and increased demand on the energy system. With global warming, these extremes are expected to decrease, as observed in various indicators. This study simulates extreme cold spells of 15 days using a Stochastic"
     },
     {
-      "relation_id": "cooccur_0066",
+      "relation_id": "cooccur_0067",
       "source": "ECMWF",
       "target": "Europe",
       "type": "CO_OCCURS_WITH",
@@ -2815,7 +2819,7 @@
       "excerpt": "Daily mean surface temperature (TG) data were obtained from the fifth version (ERA5) of the atmospheric reanalysis of the European Centre for Medium-Range Weather Forecasts (ECMWF) (Hersbach et al., 2020). Data from 1950 to 2021 have been retrieved with a spatial resolution of 0.25°× 0.25°. Daily temperature fields hav"
     },
     {
-      "relation_id": "cooccur_0067",
+      "relation_id": "cooccur_0068",
       "source": "France",
       "target": "NAO",
       "type": "CO_OCCURS_WITH",
@@ -2828,7 +2832,7 @@
       "excerpt": "Z500 mean anomalies maps during the coldest 15-day cold spells in ERA5 show a dipole between Iceland and southwestern Europe. Therefore, to investigate the dynamics of cold spells in France, we compute a Western Europe Cold Circulation index (WCC), which characterizes this atmospheric pattern, by subtracting the mean o"
     },
     {
-      "relation_id": "cooccur_0068",
+      "relation_id": "cooccur_0069",
       "source": "GCM",
       "target": "SWG",
       "type": "CO_OCCURS_WITH",
@@ -2841,7 +2845,7 @@
       "excerpt": "Méthode Pour répondre à cette question, nous utilisons un Générateur de Temps Stochastique (SWG). Dans la première partie de ce chapitre, j'adapte le SWG, initialement conçu pour les vagues de chaleur extrêmes, à la simulation d'événements de froid extrême. J'utilise comme événement de référence, l'hiver 1963. Cet hive"
     },
     {
-      "relation_id": "cooccur_0069",
+      "relation_id": "cooccur_0070",
       "source": "NAO",
       "target": "NAO-",
       "type": "CO_OCCURS_WITH",
@@ -2854,7 +2858,7 @@
       "excerpt": "The jet stream is tightly linked to weather regimes, which are major drivers of midlatitude weather. Weather regime patterns are defined as recurrent and persistent circulation anomalies, in other words, quasi-stationary states of the atmosphere (Hannachi et al. 2017). They are obtained through statistical analysis (us"
     },
     {
-      "relation_id": "cooccur_0070",
+      "relation_id": "cooccur_0071",
       "source": "NAO",
       "target": "WCC",
       "type": "CO_OCCURS_WITH",
@@ -2867,7 +2871,7 @@
       "excerpt": "Z500 mean anomalies maps during the coldest 15-day cold spells in ERA5 show a dipole between Iceland and southwestern Europe. Therefore, to investigate the dynamics of cold spells in France, we compute a Western Europe Cold Circulation index (WCC), which characterizes this atmospheric pattern, by subtracting the mean o"
     },
     {
-      "relation_id": "cooccur_0071",
+      "relation_id": "cooccur_0072",
       "source": "NAO",
       "target": "atmospheric circulation",
       "type": "CO_OCCURS_WITH",
@@ -2880,7 +2884,7 @@
       "excerpt": "The North Atlantic winter jet is eddy driven and usually well separated from the subtropical jet. But the co-occurrence of thermal and eddy-driven jet mechanisms can result in a single merged jet. The configuration, latitude, speed and meandering of the jet stream are linked to different planetary wave activities and c"
     },
     {
-      "relation_id": "cooccur_0072",
+      "relation_id": "cooccur_0073",
       "source": "NAO",
       "target": "jet stream",
       "type": "CO_OCCURS_WITH",
@@ -2893,7 +2897,7 @@
       "excerpt": "The North Atlantic winter jet is eddy driven and usually well separated from the subtropical jet. But the co-occurrence of thermal and eddy-driven jet mechanisms can result in a single merged jet. The configuration, latitude, speed and meandering of the jet stream are linked to different planetary wave activities and c"
     },
     {
-      "relation_id": "cooccur_0073",
+      "relation_id": "cooccur_0074",
       "source": "SWG",
       "target": "Western Europe",
       "type": "CO_OCCURS_WITH",
@@ -2906,7 +2910,7 @@
       "excerpt": "ter. This can be explained by the fact that the map is averaged over 100 (10 % of 1000 simulations) different simulations and that simulations are less auto-correlated than observed events would be, thus having more spatial variability. Hence, we compute the z500 and z500 anomaly composites of SWG simulations for the c"
     },
     {
-      "relation_id": "cooccur_0074",
+      "relation_id": "cooccur_0075",
       "source": "WCC",
       "target": "Western Europe",
       "type": "CO_OCCURS_WITH",
@@ -2919,7 +2923,7 @@
       "excerpt": "Z500 mean anomalies maps during the coldest 15-day cold spells in ERA5 show a dipole between Iceland and southwestern Europe. Therefore, to investigate the dynamics of cold spells in France, we compute a Western Europe Cold Circulation index (WCC), which characterizes this atmospheric pattern, by subtracting the mean o"
     },
     {
-      "relation_id": "cooccur_0075",
+      "relation_id": "cooccur_0076",
       "source": "Western Europe",
       "target": "Z500",
       "type": "CO_OCCURS_WITH",
@@ -2932,7 +2936,7 @@
       "excerpt": "Z500 mean anomalies maps during the coldest 15-day cold spells in ERA5 show a dipole between Iceland and southwestern Europe. Therefore, to investigate the dynamics of cold spells in France, we compute a Western Europe Cold Circulation index (WCC), which characterizes this atmospheric pattern, by subtracting the mean o"
     },
     {
-      "relation_id": "cooccur_0076",
+      "relation_id": "cooccur_0077",
       "source": "empirical importance sampling",
       "target": "winter 1963",
       "type": "CO_OCCURS_WITH",
@@ -2945,7 +2949,7 @@
       "excerpt": "The control simulations encompass the range of observed average winter temperature (DJF), except for extremely rare values like those from the winter of 1963. The median of the importance-sampled simulations aligns closely with the coldest control simulation. Importantly, the SWG with importance sampling successfully s"
     },
     {
-      "relation_id": "cooccur_0077",
+      "relation_id": "cooccur_0078",
       "source": "extreme cold events",
       "target": "midlatitudes",
       "type": "CO_OCCURS_WITH",
@@ -2958,7 +2962,7 @@
       "excerpt": "a) Expected decrease of extreme cold events in the midlatitudes . . . . . . . . . . . . . . 9"
     },
     {
-      "relation_id": "cooccur_0078",
+      "relation_id": "cooccur_0079",
       "source": "extreme cold events",
       "target": "winter 1963",
       "type": "CO_OCCURS_WITH",
@@ -2971,7 +2975,7 @@
       "excerpt": "The question motivating the work presented in this chapter is to assess the plausibility of breaking cold records of the 20th century in the 21st century. This also stands as a case study of the use of the SWG for the study of extreme cold events, by investigating winter 1963 in Europe, and consolidates the method by c"
     },
     {
-      "relation_id": "cooccur_0079",
+      "relation_id": "cooccur_0080",
       "source": "AA",
       "target": "Europe",
       "type": "CO_OCCURS_WITH",
@@ -2984,7 +2988,7 @@
       "excerpt": "In Europe, Francis and Vavrus (2012) first proposed that AA and the subsequent sea-ice loss would lead to a slower eastward propagation of Rossby waves, due to weakened zonal winds and increased wave amplitude. This mechanism could potentially cause an increase in extreme events, including cold spells, due to prolonged"
     },
     {
-      "relation_id": "cooccur_0080",
+      "relation_id": "cooccur_0081",
       "source": "CMIP",
       "target": "CMIP6",
       "type": "CO_OCCURS_WITH",
@@ -2997,7 +3001,7 @@
       "excerpt": "The future evolution of climate under increasing greenhouse gas concentrations is generally assessed through general circulation models (GCMs), which model the atmosphere, ocean, cryosphere, and land surface, as well as their interactions. Many research institutes around the world develop their own GCMs. They collabora"
     },
     {
-      "relation_id": "cooccur_0081",
+      "relation_id": "cooccur_0082",
       "source": "CMIP6",
       "target": "GCM",
       "type": "CO_OCCURS_WITH",
@@ -3010,7 +3014,7 @@
       "excerpt": "The future evolution of climate under increasing greenhouse gas concentrations is generally assessed through general circulation models (GCMs), which model the atmosphere, ocean, cryosphere, and land surface, as well as their interactions. Many research institutes around the world develop their own GCMs. They collabora"
     },
     {
-      "relation_id": "cooccur_0082",
+      "relation_id": "cooccur_0083",
       "source": "CMIP6",
       "target": "climate change",
       "type": "CO_OCCURS_WITH",
@@ -3023,7 +3027,7 @@
       "excerpt": "dynamics of extreme cold spells evolve with climate change in CMIP6 models. Then, we investigate more precisely the role of dynamics in extreme cold spells in both the present and future. Finally, discussions and conclusions appear in Section 5."
     },
     {
-      "relation_id": "cooccur_0083",
+      "relation_id": "cooccur_0084",
       "source": "CMIP6",
       "target": "extreme cold events",
       "type": "CO_OCCURS_WITH",
@@ -3036,7 +3040,7 @@
       "excerpt": "The maps (Fig. 5) and the WCC values (Fig. 4) show that there is no significant change in the dynamics of cold spells with high levels of warming. In Fig. 4 more than half of models have a negative median WCC in SWG simulations. Models that have the most positive values are CanESM5 and FGOALS-g3, which are models that "
     },
     {
-      "relation_id": "cooccur_0084",
+      "relation_id": "cooccur_0085",
       "source": "DJF",
       "target": "atmospheric circulation",
       "type": "CO_OCCURS_WITH",
@@ -3049,7 +3053,7 @@
       "excerpt": "Figure 1. Winter temperature anomaly time series over central Europe (Germany domain) and long-term trends: (a) 1951-2023 winter (DJF) temperature anomalies and the contribution of atmospheric circulation (blue line), and \"unconditional\" long-term trend as a function of smoothed global mean temperature (black dashed li"
     },
     {
-      "relation_id": "cooccur_0085",
+      "relation_id": "cooccur_0086",
       "source": "DJF",
       "target": "cold wave",
       "type": "CO_OCCURS_WITH",
@@ -3062,7 +3066,7 @@
       "excerpt": "To assess worst-case-scenario winter temperatures in France, we use the winter of 1962-1963 (hereafter referred to as winter 1963) as a reference event. Winter 1963 yielded an exceptionally low mean temperature anomaly over December, January and February (DJF) of -3.4σ below the seasonal average (Fig. 1a). The year 196"
     },
     {
-      "relation_id": "cooccur_0086",
+      "relation_id": "cooccur_0087",
       "source": "Europe",
       "target": "Gessner et al.",
       "type": "CO_OCCURS_WITH",
@@ -3075,7 +3079,7 @@
       "excerpt": "The question motivating the work presented in this chapter is to assess the plausibility of breaking cold records of the 20th century in the 21st century. This also stands as a case study of the use of the SWG for the study of extreme cold events, by investigating winter 1963 in Europe, and consolidates the method by c"
     },
     {
-      "relation_id": "cooccur_0087",
+      "relation_id": "cooccur_0088",
       "source": "Europe",
       "target": "Greenland",
       "type": "CO_OCCURS_WITH",
@@ -3088,7 +3092,7 @@
       "excerpt": "In the NAO-regime, the Azores anticyclone is highly weakened and an anticyclone over Iceland replaces the usual low pressure there. A highly negative NAO index (i.e. a predominant NAO-weather regime) is usually associated with cold winters in Europe (Van Loon and Rogers 1978; Hurrell 1995). For instance, winter of 2009"
     },
     {
-      "relation_id": "cooccur_0088",
+      "relation_id": "cooccur_0089",
       "source": "Europe",
       "target": "NAO-",
       "type": "CO_OCCURS_WITH",
@@ -3101,7 +3105,7 @@
       "excerpt": "Screen (2017) states that Arctic sea-ice loss is expected to increase the negative phase of the NAO, which would cool European winters. However, they conclude that no such cooling has been observed, possibly because it is offset by thermodynamic warming."
     },
     {
-      "relation_id": "cooccur_0089",
+      "relation_id": "cooccur_0090",
       "source": "Europe",
       "target": "Siberia",
       "type": "CO_OCCURS_WITH",
@@ -3114,7 +3118,7 @@
       "excerpt": "The presence of a blocking over the North Atlantic or Scandinavia leads to a weakening of westerlies and allows the advection of cold air masses from the Arctic or Siberia. Many studies document the link between blocking and extreme cold events in Europe (Buehler et al. 2011; Sillmann et al. 2011; Pfahl 2014; Brunner e"
     },
     {
-      "relation_id": "cooccur_0090",
+      "relation_id": "cooccur_0091",
       "source": "Europe",
       "target": "cold wave",
       "type": "CO_OCCURS_WITH",
@@ -3127,7 +3131,7 @@
       "excerpt": "With this definition, 46 cold waves have been observed in France from 1947 to 2024 as displayed in Fig. 1.1. As of 2024, the last cold wave recorded occurred in 2018. An extreme cold wave occurred in February 2012, causing significant impacts on health and ecosystems in France and Western Europe (Lormée et al. 2013; de"
     },
     {
-      "relation_id": "cooccur_0091",
+      "relation_id": "cooccur_0092",
       "source": "Europe",
       "target": "dynamical adjustment",
       "type": "CO_OCCURS_WITH",
@@ -3140,7 +3144,7 @@
       "excerpt": "These approaches assume a linear separation between both components, which is a limitation of these techniques. In this study, we pursue two different approaches to dynamical adjustment. Both approaches estimate the circulation-induced component of daily mean winter temperature over the target region (Germany domain), "
     },
     {
-      "relation_id": "cooccur_0092",
+      "relation_id": "cooccur_0093",
       "source": "Europe",
       "target": "empirical importance sampling",
       "type": "CO_OCCURS_WITH",
@@ -3153,7 +3157,7 @@
       "excerpt": "Abstract. Central European winters have warmed markedly since the mid-20th century. Yet cold winters are still associated with severe societal impacts on energy systems, infrastructure, and public health. It is therefore crucial to anticipate storylines of worst-case cold winter conditions and to understand whether an "
     },
     {
-      "relation_id": "cooccur_0093",
+      "relation_id": "cooccur_0094",
       "source": "Europe",
       "target": "jet stream",
       "type": "CO_OCCURS_WITH",
@@ -3166,7 +3170,7 @@
       "excerpt": "The North Atlantic winter jet is eddy driven and usually well separated from the subtropical jet. But the co-occurrence of thermal and eddy-driven jet mechanisms can result in a single merged jet. The configuration, latitude, speed and meandering of the jet stream are linked to different planetary wave activities and c"
     },
     {
-      "relation_id": "cooccur_0094",
+      "relation_id": "cooccur_0095",
       "source": "Europe",
       "target": "polar vortex",
       "type": "CO_OCCURS_WITH",
@@ -3179,7 +3183,7 @@
       "excerpt": "Cohen et al. (2023) note that the robust Arctic warming trend is accompanied by stable cold extremes in the United States and Northeast Asia, while there is a significant decrease in Europe. These discrepancies in mid-latitude cold extremes are supposedly due to the effect of a stretched polar vortex, which is stronger"
     },
     {
-      "relation_id": "cooccur_0095",
+      "relation_id": "cooccur_0096",
       "source": "France",
       "target": "empirical importance sampling",
       "type": "CO_OCCURS_WITH",
@@ -3192,7 +3196,7 @@
       "excerpt": "Section 3.3 displays a study in which I participated that raises a similar question about winter 1963 over Germany, and that uses both the ensemble boosting and the SWG with empirical importance sampling methods to answer it. I ran the SWG simulations for this paper and computed composite maps of TG90d, Z500 and albedo"
     },
     {
-      "relation_id": "cooccur_0096",
+      "relation_id": "cooccur_0097",
       "source": "NAO",
       "target": "Z500",
       "type": "CO_OCCURS_WITH",
@@ -3205,7 +3209,7 @@
       "excerpt": "Z500 mean anomalies maps during the coldest 15-day cold spells in ERA5 show a dipole between Iceland and southwestern Europe. Therefore, to investigate the dynamics of cold spells in France, we compute a Western Europe Cold Circulation index (WCC), which characterizes this atmospheric pattern, by subtracting the mean o"
     },
     {
-      "relation_id": "cooccur_0097",
+      "relation_id": "cooccur_0098",
       "source": "NAO",
       "target": "winter 1963",
       "type": "CO_OCCURS_WITH",
@@ -3218,7 +3222,7 @@
       "excerpt": "In the NAO-regime, the Azores anticyclone is highly weakened and an anticyclone over Iceland replaces the usual low pressure there. A highly negative NAO index (i.e. a predominant NAO-weather regime) is usually associated with cold winters in Europe (Van Loon and Rogers 1978; Hurrell 1995). For instance, winter of 2009"
     },
     {
-      "relation_id": "cooccur_0098",
+      "relation_id": "cooccur_0099",
       "source": "SSP",
       "target": "WCC",
       "type": "CO_OCCURS_WITH",
@@ -3229,19 +3233,6 @@
       "page_these": 88,
       "chunk_id": "paragraph_based_00558",
       "excerpt": "Figure 5. Absolute values (contours, in m) and anomalies (shaded areas, in m) with respect to 1950-1999 of 500-hPa geopotential height (Z500) for the 10% coldest SWG simulations (i.e. 100 trajectories) for each period (columns) and SSP (rows) in KACE-1-0-G. Each maps displays the adjusted composite temperature on the t"
-    },
-    {
-      "relation_id": "cooccur_0099",
-      "source": "SWG",
-      "target": "analogues de circulation",
-      "type": "CO_OCCURS_WITH",
-      "confidence": 0.560904,
-      "extraction_method": "gazetteer_cooccurrence",
-      "occurrence_count": 3,
-      "page_pdf": 7,
-      "page_these": null,
-      "chunk_id": "paragraph_based_00006",
-      "excerpt": "1. Comment le Générateur de Temps Stochastique (abrégé en SWG pour Stochastic Weather Generator) se comporte-t-il dans la simulation d'événements de froid extrême, et comment se compare-t-il à d'autres méthodes de simulation d'événements rares ? De nombreux algorithmes d'événements rares en sciences du climat ont été d"
     },
     {
       "relation_id": "cooccur_0100",
@@ -3272,19 +3263,6 @@
     {
       "relation_id": "cooccur_0102",
       "source": "analogues",
-      "target": "analogues de circulation",
-      "type": "CO_OCCURS_WITH",
-      "confidence": 0.560904,
-      "extraction_method": "gazetteer_cooccurrence",
-      "occurrence_count": 3,
-      "page_pdf": 7,
-      "page_these": null,
-      "chunk_id": "paragraph_based_00006",
-      "excerpt": "1. Comment le Générateur de Temps Stochastique (abrégé en SWG pour Stochastic Weather Generator) se comporte-t-il dans la simulation d'événements de froid extrême, et comment se compare-t-il à d'autres méthodes de simulation d'événements rares ? De nombreux algorithmes d'événements rares en sciences du climat ont été d"
-    },
-    {
-      "relation_id": "cooccur_0103",
-      "source": "analogues",
       "target": "climate change",
       "type": "CO_OCCURS_WITH",
       "confidence": 0.560904,
@@ -3296,7 +3274,7 @@
       "excerpt": "ERA5 data are not stationary because of climate change between 1950 and 2020. This is illustrated for the temperature time series at different event durations in Fig. 1. This also appears in the z500 variations due to thermal expansion of the atmosphere. Thus we first checked that the non-stationarity does not affect t"
     },
     {
-      "relation_id": "cooccur_0104",
+      "relation_id": "cooccur_0103",
       "source": "atmospheric circulation",
       "target": "climate change",
       "type": "CO_OCCURS_WITH",
@@ -3309,7 +3287,7 @@
       "excerpt": "The effect of climate change on the frequency and intensity of extreme events can be decomposed into thermodynamic and dynamic effects (Vautard et al. 2016). The thermodynamic effect involves the warming of the atmosphere, directly leading to more extreme heatwaves, less extreme cold spells, and more intense extreme pr"
     },
     {
-      "relation_id": "cooccur_0105",
+      "relation_id": "cooccur_0104",
       "source": "atmospheric circulation",
       "target": "dynamical adjustment",
       "type": "CO_OCCURS_WITH",
@@ -3322,7 +3300,7 @@
       "excerpt": "We start our analysis in Fig. 1 by characterizing circulation-induced and residual (thermodynamical) trends of the domain-averaged winter temperature time series over the Germany domain. Dynamical adjustment is a technique in climate science, which aims to estimate the influence of atmospheric circulation on a target s"
     },
     {
-      "relation_id": "cooccur_0106",
+      "relation_id": "cooccur_0105",
       "source": "climate change",
       "target": "midlatitudes",
       "type": "CO_OCCURS_WITH",
@@ -3335,7 +3313,7 @@
       "excerpt": "Winter cold spells in the midlatitudes have had wide-ranging impacts, affecting agriculture (Trnka et al., 2011; Vogel et al., 2019), health (Gasparrini et al., 2015; Smith and Sheridan, 2019), infrastructure (Chang et al., 2007) or energy systems (Añel et al., 2017; Bessec and Fouquau, 2008; Van Der Wiel et al., 2019)"
     },
     {
-      "relation_id": "cooccur_0107",
+      "relation_id": "cooccur_0106",
       "source": "ensemble boosting",
       "target": "winter 1963",
       "type": "CO_OCCURS_WITH",
@@ -3348,7 +3326,7 @@
       "excerpt": "The question motivating the work presented in this chapter is to assess the plausibility of breaking cold records of the 20th century in the 21st century. This also stands as a case study of the use of the SWG for the study of extreme cold events, by investigating winter 1963 in Europe, and consolidates the method by c"
     },
     {
-      "relation_id": "cooccur_0108",
+      "relation_id": "cooccur_0107",
       "source": "AA",
       "target": "AMOC",
       "type": "CO_OCCURS_WITH",
@@ -3361,7 +3339,7 @@
       "excerpt": "Nevertheless, there are uncertainties surrounding the impact of Arctic amplification and the Atlantic Meridional Overturning Circulation (AMOC) on cold extremes. For instance, these phenomena could increase the meanders of the jet stream, leading to more frequent and intense cold spells (Geen et al., 2023), although th"
     },
     {
-      "relation_id": "cooccur_0109",
+      "relation_id": "cooccur_0108",
       "source": "AA",
       "target": "France",
       "type": "CO_OCCURS_WITH",
@@ -3374,7 +3352,7 @@
       "excerpt": "However, uncertainties remain about the potential dynamical effects of climate change on severe winter midlatitude weather (Cohen et al., 2020; Horton et al., 2015; Overland et al., 2016; Shepherd, 2015). Arctic amplification (AA) is a mechanism that may lead to an increase in severe winter weather in the midlatitudes "
     },
     {
-      "relation_id": "cooccur_0110",
+      "relation_id": "cooccur_0109",
       "source": "AA",
       "target": "atmospheric circulation",
       "type": "CO_OCCURS_WITH",
@@ -3387,7 +3365,7 @@
       "excerpt": "The direct thermodynamical warming is expected to be further amplified by feedbacks such as snow-albedo effects and because of the weakening of cold air advection in the mid-latitudes due to Arctic amplification, which acts to also reduce mid-latitude wintertime temperature variance (Screen, 2014; Schneider et al., 201"
     },
     {
-      "relation_id": "cooccur_0111",
+      "relation_id": "cooccur_0110",
       "source": "AA",
       "target": "jet stream",
       "type": "CO_OCCURS_WITH",
@@ -3400,7 +3378,7 @@
       "excerpt": "In response, Wallace et al. (2014) argued that, despite the possibility of such linkages, cold air outbreaks in the mid-latitudes and the recently observed decrease in the rate of cold records relative to hot ones are not incompatible with global warming. Therefore, these events should not be the central focus of the c"
     },
     {
-      "relation_id": "cooccur_0112",
+      "relation_id": "cooccur_0111",
       "source": "AMOC",
       "target": "Europe",
       "type": "CO_OCCURS_WITH",
@@ -3413,7 +3391,7 @@
       "excerpt": "However, the study also warns about the capacity of models to accurately reproduce the frequency of CAOs in the North Atlantic, supposedly because of the modelling of complex processes such as the Atlantic Meridional Overturning Circulation (AMOC). In Western Europe, De Vries et al. (2012) state that the intensity of c"
     },
     {
-      "relation_id": "cooccur_0113",
+      "relation_id": "cooccur_0112",
       "source": "AR6",
       "target": "IPCC",
       "type": "CO_OCCURS_WITH",
@@ -3426,7 +3404,7 @@
       "excerpt": "Extreme cold events are projected to further decrease with global warming (Seneviratne et al. 2021; Committee on Extreme Weather Events and Climate Change Attribution et al. 2016). With increasing warming levels, as stated in the IPCC AR6: \"the frequency and intensity of [. . . ] cold extremes will continue to decrease"
     },
     {
-      "relation_id": "cooccur_0114",
+      "relation_id": "cooccur_0113",
       "source": "Atlantic ridge",
       "target": "NAO",
       "type": "CO_OCCURS_WITH",
@@ -3439,7 +3417,7 @@
       "excerpt": "The jet stream is tightly linked to weather regimes, which are major drivers of midlatitude weather. Weather regime patterns are defined as recurrent and persistent circulation anomalies, in other words, quasi-stationary states of the atmosphere (Hannachi et al. 2017). They are obtained through statistical analysis (us"
     },
     {
-      "relation_id": "cooccur_0115",
+      "relation_id": "cooccur_0114",
       "source": "Atlantic ridge",
       "target": "NAO-",
       "type": "CO_OCCURS_WITH",
@@ -3452,7 +3430,7 @@
       "excerpt": "The jet stream is tightly linked to weather regimes, which are major drivers of midlatitude weather. Weather regime patterns are defined as recurrent and persistent circulation anomalies, in other words, quasi-stationary states of the atmosphere (Hannachi et al. 2017). They are obtained through statistical analysis (us"
     },
     {
-      "relation_id": "cooccur_0116",
+      "relation_id": "cooccur_0115",
       "source": "CAO",
       "target": "Europe",
       "type": "CO_OCCURS_WITH",
@@ -3465,7 +3443,7 @@
       "excerpt": "a warming rate three to five times higher than the warming rate of mean global temperature from 1900 to 2018. Both Vavrus et al. (2006) and Smith and Sheridan (2020) demonstrated a decrease in the frequency of cold air outbreaks (CAOs) in Europe. Statistics for the entire winter season (DJF) also indicate a decrease in"
     },
     {
-      "relation_id": "cooccur_0117",
+      "relation_id": "cooccur_0116",
       "source": "CAO",
       "target": "jet stream",
       "type": "CO_OCCURS_WITH",
@@ -3478,7 +3456,7 @@
       "excerpt": "In response, Wallace et al. (2014) argued that, despite the possibility of such linkages, cold air outbreaks in the mid-latitudes and the recently observed decrease in the rate of cold records relative to hot ones are not incompatible with global warming. Therefore, these events should not be the central focus of the c"
     },
     {
-      "relation_id": "cooccur_0118",
+      "relation_id": "cooccur_0117",
       "source": "CMIP5",
       "target": "CMIP6",
       "type": "CO_OCCURS_WITH",
@@ -3491,7 +3469,7 @@
       "excerpt": "Thorarinsdottir et al. (2020) conducted an evaluation of model performances for the simulation of extreme events by comparing monthly minimum and maximum temperature distributions between CMIP5, CMIP6, and several reanalysis and observational products. The study demonstrates that CMIP6 models perform well compared to E"
     },
     {
-      "relation_id": "cooccur_0119",
+      "relation_id": "cooccur_0118",
       "source": "DJF",
       "target": "SSP",
       "type": "CO_OCCURS_WITH",
@@ -3504,7 +3482,7 @@
       "excerpt": "Figure 1. Empirical probability distributions of DJF mean temperatures (without mean correction) over France from 1950 to 2000 for ERA5 (black) and the 11 CMIP6 models (colours) in Table 1. In the box plots, the boxes represent the median (q50), with the lower and upper hinges denoting the first (q25) and third (q75) q"
     },
     {
-      "relation_id": "cooccur_0120",
+      "relation_id": "cooccur_0119",
       "source": "DJF",
       "target": "empirical importance sampling",
       "type": "CO_OCCURS_WITH",
@@ -3517,7 +3495,7 @@
       "excerpt": "The control simulations encompass the range of observed average winter temperature (DJF), except for extremely rare values like those from the winter of 1963. The median of the importance-sampled simulations aligns closely with the coldest control simulation. Importantly, the SWG with importance sampling successfully s"
     },
     {
-      "relation_id": "cooccur_0121",
+      "relation_id": "cooccur_0120",
       "source": "EEA",
       "target": "climate change",
       "type": "CO_OCCURS_WITH",
@@ -3530,7 +3508,7 @@
       "excerpt": "A field of climatology that has specifically focused on extreme events in recent decades is Extreme Event Attribution (EEA). It aims to assess the contribution of a specific cause, primarily human-driven climate change, to observed changes in extreme events. An EEA study about heavy rainfall in Australia that I contrib"
     },
     {
-      "relation_id": "cooccur_0122",
+      "relation_id": "cooccur_0121",
       "source": "Europe",
       "target": "QBO",
       "type": "CO_OCCURS_WITH",
@@ -3543,7 +3521,7 @@
       "excerpt": "A reversal of the mean zonal winds of the stratospheric polar vortex is called a Sudden Stratospheric Warming (SSW). SSWs affect mid-latitude cold extremes, especially in North America and Europe (Butler et al. 2017). The record winter of 1963 featured a SSW in January 1963, which could have enhanced the NAO weather re"
     },
     {
-      "relation_id": "cooccur_0123",
+      "relation_id": "cooccur_0122",
       "source": "Europe",
       "target": "SB",
       "type": "CO_OCCURS_WITH",
@@ -3556,7 +3534,7 @@
       "excerpt": "In the NAO-regime, the Azores anticyclone is highly weakened and an anticyclone over Iceland replaces the usual low pressure there. A highly negative NAO index (i.e. a predominant NAO-weather regime) is usually associated with cold winters in Europe (Van Loon and Rogers 1978; Hurrell 1995). For instance, winter of 2009"
     },
     {
-      "relation_id": "cooccur_0124",
+      "relation_id": "cooccur_0123",
       "source": "Europe",
       "target": "SSW",
       "type": "CO_OCCURS_WITH",
@@ -3569,7 +3547,7 @@
       "excerpt": "A reversal of the mean zonal winds of the stratospheric polar vortex is called a Sudden Stratospheric Warming (SSW). SSWs affect mid-latitude cold extremes, especially in North America and Europe (Butler et al. 2017). The record winter of 1963 featured a SSW in January 1963, which could have enhanced the NAO weather re"
     },
     {
-      "relation_id": "cooccur_0125",
+      "relation_id": "cooccur_0124",
       "source": "Europe",
       "target": "midlatitudes",
       "type": "CO_OCCURS_WITH",
@@ -3582,7 +3560,7 @@
       "excerpt": "Winter cold spells in the midlatitudes have had wide-ranging impacts, affecting agriculture (Trnka et al., 2011; Vogel et al., 2019), health (Gasparrini et al., 2015; Smith and Sheridan, 2019), infrastructure (Chang et al., 2007) or energy systems (Añel et al., 2017; Bessec and Fouquau, 2008; Van Der Wiel et al., 2019)"
     },
     {
-      "relation_id": "cooccur_0126",
+      "relation_id": "cooccur_0125",
       "source": "France",
       "target": "SSP",
       "type": "CO_OCCURS_WITH",
@@ -3595,7 +3573,7 @@
       "excerpt": "Figure 1. Empirical probability distributions of DJF mean temperatures (without mean correction) over France from 1950 to 2000 for ERA5 (black) and the 11 CMIP6 models (colours) in Table 1. In the box plots, the boxes represent the median (q50), with the lower and upper hinges denoting the first (q25) and third (q75) q"
     },
     {
-      "relation_id": "cooccur_0127",
+      "relation_id": "cooccur_0126",
       "source": "France",
       "target": "Siberia",
       "type": "CO_OCCURS_WITH",
@@ -3608,7 +3586,7 @@
       "excerpt": "cold event. A Scandinavian blocking brings cold air through Siberia and the North-East of Europe. That air remains over land areas. Therefore this configuration, sometimes referred to as Moscow-Paris express, usually causes the most intense cold spells over Western Europe and France (Fig. 1.4). When air is advected thr"
     },
     {
-      "relation_id": "cooccur_0128",
+      "relation_id": "cooccur_0127",
       "source": "France",
       "target": "midlatitudes",
       "type": "CO_OCCURS_WITH",
@@ -3621,7 +3599,7 @@
       "excerpt": "However, uncertainties remain about the potential dynamical effects of climate change on severe winter midlatitude weather (Cohen et al., 2020; Horton et al., 2015; Overland et al., 2016; Shepherd, 2015). Arctic amplification (AA) is a mechanism that may lead to an increase in severe winter weather in the midlatitudes "
     },
     {
-      "relation_id": "cooccur_0129",
+      "relation_id": "cooccur_0128",
       "source": "Gessner et al.",
       "target": "atmospheric circulation",
       "type": "CO_OCCURS_WITH",
@@ -3634,20 +3612,7 @@
       "excerpt": "This chapter also presents a comparison study between the analogues-SWG and another rare event algorithm: the ensemble boosting of Gessner et al. (2021). The comparison shows that both methods perform similarly for the computation of extreme cold winters over Central Europe. The ensemble boosting simulated events are s"
     },
     {
-      "relation_id": "cooccur_0130",
-      "source": "Gessner et al.",
-      "target": "ensemble boosting de Gessner et al. (2021)",
-      "type": "CO_OCCURS_WITH",
-      "confidence": 0.537889,
-      "extraction_method": "gazetteer_cooccurrence",
-      "occurrence_count": 2,
-      "page_pdf": 84,
-      "page_these": 69,
-      "chunk_id": "paragraph_based_00444",
-      "excerpt": "Méthode Pour répondre à cette question, nous utilisons un Générateur de Temps Stochastique (SWG). Dans la première partie de ce chapitre, j'adapte le SWG, initialement conçu pour les vagues de chaleur extrêmes, à la simulation d'événements de froid extrême. J'utilise comme événement de référence, l'hiver 1963. Cet hive"
-    },
-    {
-      "relation_id": "cooccur_0131",
+      "relation_id": "cooccur_0129",
       "source": "Gessner et al.",
       "target": "extreme cold events",
       "type": "CO_OCCURS_WITH",
@@ -3660,7 +3625,7 @@
       "excerpt": "The question motivating the work presented in this chapter is to assess the plausibility of breaking cold records of the 20th century in the 21st century. This also stands as a case study of the use of the SWG for the study of extreme cold events, by investigating winter 1963 in Europe, and consolidates the method by c"
     },
     {
-      "relation_id": "cooccur_0132",
+      "relation_id": "cooccur_0130",
       "source": "Greenland",
       "target": "NAO",
       "type": "CO_OCCURS_WITH",
@@ -3673,7 +3638,7 @@
       "excerpt": "In the NAO-regime, the Azores anticyclone is highly weakened and an anticyclone over Iceland replaces the usual low pressure there. A highly negative NAO index (i.e. a predominant NAO-weather regime) is usually associated with cold winters in Europe (Van Loon and Rogers 1978; Hurrell 1995). For instance, winter of 2009"
     },
     {
-      "relation_id": "cooccur_0133",
+      "relation_id": "cooccur_0131",
       "source": "Greenland",
       "target": "Western Europe",
       "type": "CO_OCCURS_WITH",
@@ -3686,7 +3651,7 @@
       "excerpt": "In the NAO-regime, the Azores anticyclone is highly weakened and an anticyclone over Iceland replaces the usual low pressure there. A highly negative NAO index (i.e. a predominant NAO-weather regime) is usually associated with cold winters in Europe (Van Loon and Rogers 1978; Hurrell 1995). For instance, winter of 2009"
     },
     {
-      "relation_id": "cooccur_0134",
+      "relation_id": "cooccur_0132",
       "source": "Greenland",
       "target": "winter 1963",
       "type": "CO_OCCURS_WITH",
@@ -3699,7 +3664,7 @@
       "excerpt": "In the NAO-regime, the Azores anticyclone is highly weakened and an anticyclone over Iceland replaces the usual low pressure there. A highly negative NAO index (i.e. a predominant NAO-weather regime) is usually associated with cold winters in Europe (Van Loon and Rogers 1978; Hurrell 1995). For instance, winter of 2009"
     },
     {
-      "relation_id": "cooccur_0135",
+      "relation_id": "cooccur_0133",
       "source": "IPCC",
       "target": "climate change",
       "type": "CO_OCCURS_WITH",
@@ -3712,7 +3677,7 @@
       "excerpt": "A climate extreme (extreme weather or climate event) is defined in the Intergovernmental Panel on Climate Change (IPCC) Glossary as \"the occurrence of a value of a weather or climate variable above (or below) a threshold value near the upper (or lower) ends of the range of observed values of the variable.\" (IPCC 2021)"
     },
     {
-      "relation_id": "cooccur_0136",
+      "relation_id": "cooccur_0134",
       "source": "NAO",
       "target": "SB",
       "type": "CO_OCCURS_WITH",
@@ -3725,7 +3690,7 @@
       "excerpt": "The jet stream is tightly linked to weather regimes, which are major drivers of midlatitude weather. Weather regime patterns are defined as recurrent and persistent circulation anomalies, in other words, quasi-stationary states of the atmosphere (Hannachi et al. 2017). They are obtained through statistical analysis (us"
     },
     {
-      "relation_id": "cooccur_0137",
+      "relation_id": "cooccur_0135",
       "source": "QBO",
       "target": "SSW",
       "type": "CO_OCCURS_WITH",
@@ -3738,7 +3703,7 @@
       "excerpt": "A reversal of the mean zonal winds of the stratospheric polar vortex is called a Sudden Stratospheric Warming (SSW). SSWs affect mid-latitude cold extremes, especially in North America and Europe (Butler et al. 2017). The record winter of 1963 featured a SSW in January 1963, which could have enhanced the NAO weather re"
     },
     {
-      "relation_id": "cooccur_0138",
+      "relation_id": "cooccur_0136",
       "source": "QBO",
       "target": "polar vortex",
       "type": "CO_OCCURS_WITH",
@@ -3751,7 +3716,7 @@
       "excerpt": "A reversal of the mean zonal winds of the stratospheric polar vortex is called a Sudden Stratospheric Warming (SSW). SSWs affect mid-latitude cold extremes, especially in North America and Europe (Butler et al. 2017). The record winter of 1963 featured a SSW in January 1963, which could have enhanced the NAO weather re"
     },
     {
-      "relation_id": "cooccur_0139",
+      "relation_id": "cooccur_0137",
       "source": "SB",
       "target": "Western Europe",
       "type": "CO_OCCURS_WITH",
@@ -3764,7 +3729,7 @@
       "excerpt": "In the NAO-regime, the Azores anticyclone is highly weakened and an anticyclone over Iceland replaces the usual low pressure there. A highly negative NAO index (i.e. a predominant NAO-weather regime) is usually associated with cold winters in Europe (Van Loon and Rogers 1978; Hurrell 1995). For instance, winter of 2009"
     },
     {
-      "relation_id": "cooccur_0140",
+      "relation_id": "cooccur_0138",
       "source": "SB",
       "target": "jet stream",
       "type": "CO_OCCURS_WITH",
@@ -3777,7 +3742,7 @@
       "excerpt": "The jet stream is tightly linked to weather regimes, which are major drivers of midlatitude weather. Weather regime patterns are defined as recurrent and persistent circulation anomalies, in other words, quasi-stationary states of the atmosphere (Hannachi et al. 2017). They are obtained through statistical analysis (us"
     },
     {
-      "relation_id": "cooccur_0141",
+      "relation_id": "cooccur_0139",
       "source": "SSP",
       "target": "analogues",
       "type": "CO_OCCURS_WITH",
@@ -3790,7 +3755,7 @@
       "excerpt": "For CMIP6 models, the historical period (1950-2015) is concatenated to the run of each SSP (2015-2100). This results in a 150-year files for each model and SSP, which is then divided into three non-overlapping climate periods of 50-year. Therefore the first analogue period (1950-1999) is common to the four SSPs, while "
     },
     {
-      "relation_id": "cooccur_0142",
+      "relation_id": "cooccur_0140",
       "source": "SSW",
       "target": "polar vortex",
       "type": "CO_OCCURS_WITH",
@@ -3803,7 +3768,7 @@
       "excerpt": "A reversal of the mean zonal winds of the stratospheric polar vortex is called a Sudden Stratospheric Warming (SSW). SSWs affect mid-latitude cold extremes, especially in North America and Europe (Butler et al. 2017). The record winter of 1963 featured a SSW in January 1963, which could have enhanced the NAO weather re"
     },
     {
-      "relation_id": "cooccur_0143",
+      "relation_id": "cooccur_0141",
       "source": "SWG",
       "target": "cold wave",
       "type": "CO_OCCURS_WITH",
@@ -3816,20 +3781,33 @@
       "excerpt": "winter events, I use the term \"cold spell\" because the analyses conducted with the SWG examine cold events that are relatively attainable within a given climate. In statistical terms, an event equivalent to the February 2012 cold wave in the future would not necessarily be considered a cold wave according to Météo-Fran"
     },
     {
-      "relation_id": "cooccur_0144",
-      "source": "SWG",
-      "target": "ensemble boosting de Gessner et al. (2021)",
+      "relation_id": "cooccur_0142",
+      "source": "SWG results",
+      "target": "analogues",
       "type": "CO_OCCURS_WITH",
       "confidence": 0.537889,
       "extraction_method": "gazetteer_cooccurrence",
       "occurrence_count": 2,
-      "page_pdf": 84,
-      "page_these": 69,
-      "chunk_id": "paragraph_based_00444",
-      "excerpt": "Méthode Pour répondre à cette question, nous utilisons un Générateur de Temps Stochastique (SWG). Dans la première partie de ce chapitre, j'adapte le SWG, initialement conçu pour les vagues de chaleur extrêmes, à la simulation d'événements de froid extrême. J'utilise comme événement de référence, l'hiver 1963. Cet hive"
+      "page_pdf": 43,
+      "page_these": 28,
+      "chunk_id": "paragraph_based_00193",
+      "excerpt": "Figure 2.5: Sensitivity of SWG results to the method used to move forward in time. Boxplots of temperatures of the SWG outputs initialized on December 1st 1962 for 1951-1999 and 1972-2021, with transitions either from the current state to analogues of its image (blue) or to images of its analogues (red). Horizontal gre"
     },
     {
-      "relation_id": "cooccur_0145",
+      "relation_id": "cooccur_0143",
+      "source": "SWG results",
+      "target": "extreme cold events",
+      "type": "CO_OCCURS_WITH",
+      "confidence": 0.537889,
+      "extraction_method": "gazetteer_cooccurrence",
+      "occurrence_count": 2,
+      "page_pdf": 122,
+      "page_these": 107,
+      "chunk_id": "paragraph_based_00594",
+      "excerpt": "I compared the SWG results to those of another rare event algorithm: the splitting method of ensemble boosting by Gessner et al. (2021). The SWG and ensemble boosting yielded very similar and coherent results, despite the two algorithms using different approaches, thus confirming the validity of the implementation of S"
+    },
+    {
+      "relation_id": "cooccur_0144",
       "source": "Siberia",
       "target": "Western Europe",
       "type": "CO_OCCURS_WITH",
@@ -3842,7 +3820,7 @@
       "excerpt": "cold event. A Scandinavian blocking brings cold air through Siberia and the North-East of Europe. That air remains over land areas. Therefore this configuration, sometimes referred to as Moscow-Paris express, usually causes the most intense cold spells over Western Europe and France (Fig. 1.4). When air is advected thr"
     },
     {
-      "relation_id": "cooccur_0146",
+      "relation_id": "cooccur_0145",
       "source": "Siberia",
       "target": "extreme cold events",
       "type": "CO_OCCURS_WITH",
@@ -3855,7 +3833,7 @@
       "excerpt": "The presence of a blocking over the North Atlantic or Scandinavia leads to a weakening of westerlies and allows the advection of cold air masses from the Arctic or Siberia. Many studies document the link between blocking and extreme cold events in Europe (Buehler et al. 2011; Sillmann et al. 2011; Pfahl 2014; Brunner e"
     },
     {
-      "relation_id": "cooccur_0147",
+      "relation_id": "cooccur_0146",
       "source": "WCC",
       "target": "extreme cold events",
       "type": "CO_OCCURS_WITH",
@@ -3868,7 +3846,7 @@
       "excerpt": "The maps (Fig. 5) and the WCC values (Fig. 4) show that there is no significant change in the dynamics of cold spells with high levels of warming. In Fig. 4 more than half of models have a negative median WCC in SWG simulations. Models that have the most positive values are CanESM5 and FGOALS-g3, which are models that "
     },
     {
-      "relation_id": "cooccur_0148",
+      "relation_id": "cooccur_0147",
       "source": "WMO",
       "target": "cold wave",
       "type": "CO_OCCURS_WITH",
@@ -3881,7 +3859,7 @@
       "excerpt": "The lack of consistency in the definition of extreme events is also found in the definition of cold spells. In its guidelines the World Meteorological Organisation (WMO) defines a cold wave as \"a meteorological event generally characterized by a sharp drop in air temperature near the Earth's surface, leading to extreme"
     },
     {
-      "relation_id": "cooccur_0149",
+      "relation_id": "cooccur_0148",
       "source": "Z500",
       "target": "winter 1963",
       "type": "CO_OCCURS_WITH",
@@ -3894,7 +3872,7 @@
       "excerpt": "Figure 2.8: Indicators of the physical consistency of SWG trajectories. Boxplots of daily derivatives of Z500 (in m/day) (a) and TG (in ◦C/day) (b) for winters in ERA5, in the SWG simulations and in random trajectories. (c) Normalized distribution of the TG90d of 1000 SWG simulations with αcal = 0.5 (red histogram, wit"
     },
     {
-      "relation_id": "cooccur_0150",
+      "relation_id": "cooccur_0149",
       "source": "analogues",
       "target": "empirical importance sampling",
       "type": "CO_OCCURS_WITH",
@@ -3907,8 +3885,21 @@
       "excerpt": "These methods involve modifying directly the dynamic of the system to favour trajectories leading to extreme events. This can be done quite easily in a discrete stochastic model (Yiou and Jézéquel 2020). The Stochastic Weather Generator (SWG) with empirical importance sampling employed in this manuscript falls into thi"
     },
     {
-      "relation_id": "cooccur_0151",
+      "relation_id": "cooccur_0150",
       "source": "analogues",
+      "target": "ensemble boosting",
+      "type": "CO_OCCURS_WITH",
+      "confidence": 0.537889,
+      "extraction_method": "gazetteer_cooccurrence",
+      "occurrence_count": 2,
+      "page_pdf": 83,
+      "page_these": 68,
+      "chunk_id": "paragraph_based_00441",
+      "excerpt": "This chapter also presents a comparison study between the analogues-SWG and another rare event algorithm: the ensemble boosting of Gessner et al. (2021). The comparison shows that both methods perform similarly for the computation of extreme cold winters over Central Europe. The ensemble boosting simulated events are s"
+    },
+    {
+      "relation_id": "cooccur_0151",
+      "source": "atmospheric circulation",
       "target": "ensemble boosting",
       "type": "CO_OCCURS_WITH",
       "confidence": 0.537889,
@@ -3922,19 +3913,6 @@
     {
       "relation_id": "cooccur_0152",
       "source": "atmospheric circulation",
-      "target": "ensemble boosting",
-      "type": "CO_OCCURS_WITH",
-      "confidence": 0.537889,
-      "extraction_method": "gazetteer_cooccurrence",
-      "occurrence_count": 2,
-      "page_pdf": 83,
-      "page_these": 68,
-      "chunk_id": "paragraph_based_00441",
-      "excerpt": "This chapter also presents a comparison study between the analogues-SWG and another rare event algorithm: the ensemble boosting of Gessner et al. (2021). The comparison shows that both methods perform similarly for the computation of extreme cold winters over Central Europe. The ensemble boosting simulated events are s"
-    },
-    {
-      "relation_id": "cooccur_0153",
-      "source": "atmospheric circulation",
       "target": "extreme cold events",
       "type": "CO_OCCURS_WITH",
       "confidence": 0.537889,
@@ -3946,7 +3924,7 @@
       "excerpt": "Figure 8. Yearly trend in the frequency of low WCC days by global warming rate between 1950 and 2100 for each 11 CMIP6 (colours) and scenario (shapes). Filled points outline the cases for which the WCC trend is significant according to a Mann-Kendall test. of warming. However ongoing electrification in Europe and the g"
     },
     {
-      "relation_id": "cooccur_0154",
+      "relation_id": "cooccur_0153",
       "source": "atmospheric circulation",
       "target": "jet stream",
       "type": "CO_OCCURS_WITH",
@@ -3959,7 +3937,7 @@
       "excerpt": "The North Atlantic winter jet is eddy driven and usually well separated from the subtropical jet. But the co-occurrence of thermal and eddy-driven jet mechanisms can result in a single merged jet. The configuration, latitude, speed and meandering of the jet stream are linked to different planetary wave activities and c"
     },
     {
-      "relation_id": "cooccur_0155",
+      "relation_id": "cooccur_0154",
       "source": "cold wave",
       "target": "winter 1963",
       "type": "CO_OCCURS_WITH",
@@ -3972,20 +3950,7 @@
       "excerpt": "To assess worst-case-scenario winter temperatures in France, we use the winter of 1962-1963 (hereafter referred to as winter 1963) as a reference event. Winter 1963 yielded an exceptionally low mean temperature anomaly over December, January and February (DJF) of -3.4σ below the seasonal average (Fig. 1a). The year 196"
     },
     {
-      "relation_id": "cooccur_0156",
-      "source": "ensemble boosting",
-      "target": "ensemble boosting de Gessner et al. (2021)",
-      "type": "CO_OCCURS_WITH",
-      "confidence": 0.537889,
-      "extraction_method": "gazetteer_cooccurrence",
-      "occurrence_count": 2,
-      "page_pdf": 84,
-      "page_these": 69,
-      "chunk_id": "paragraph_based_00444",
-      "excerpt": "Méthode Pour répondre à cette question, nous utilisons un Générateur de Temps Stochastique (SWG). Dans la première partie de ce chapitre, j'adapte le SWG, initialement conçu pour les vagues de chaleur extrêmes, à la simulation d'événements de froid extrême. J'utilise comme événement de référence, l'hiver 1963. Cet hive"
-    },
-    {
-      "relation_id": "cooccur_0157",
+      "relation_id": "cooccur_0155",
       "source": "ensemble boosting",
       "target": "extreme cold events",
       "type": "CO_OCCURS_WITH",
@@ -3998,7 +3963,7 @@
       "excerpt": "The question motivating the work presented in this chapter is to assess the plausibility of breaking cold records of the 20th century in the 21st century. This also stands as a case study of the use of the SWG for the study of extreme cold events, by investigating winter 1963 in Europe, and consolidates the method by c"
     },
     {
-      "relation_id": "cooccur_0158",
+      "relation_id": "cooccur_0156",
       "source": "jet stream",
       "target": "winter 1963",
       "type": "CO_OCCURS_WITH",

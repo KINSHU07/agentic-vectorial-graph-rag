@@ -71,7 +71,7 @@ def build_workflow(service):
             "use_hybrid": "Hybrid Vector-Graph RAG",
             "abstain": "Abstention",
         }
-        reward = 1.0 if (estimated_type == "unknown") == (answer_text == "Je ne sais pas.") else -1.0
+        reward = 1.0 if (estimated_type == "unknown") == (answer_text == "I don't know.") else -1.0
         if action == "use_hybrid":
             reward -= 0.3
         response = {
@@ -92,7 +92,7 @@ def build_workflow(service):
                 "q_learning_policy",
                 f"action:{action}",
                 "context_verification",
-                "extractive_answer" if answer_text != "Je ne sais pas." else "abstention",
+                "extractive_answer" if answer_text != "I don't know." else "abstention",
             ],
             "chunks": chunks,
             "pages_pdf": pages_pdf,
@@ -104,7 +104,7 @@ def build_workflow(service):
             "cypher": execution["subgraph"].get("cypher"),
             "neo4j_status": service.neo4j.status(),
             "reward": round(reward, 3),
-            "grounding": "verified_evaluation_evidence" if nearest and match_score >= 0.30 else "retrieved_extract",
+            "grounding": "verified_evaluation_evidence" if nearest and match_score >= 0.50 else "retrieved_extract",
         }
         return {"response": response}
 

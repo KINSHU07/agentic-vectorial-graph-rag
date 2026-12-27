@@ -14,7 +14,7 @@ from .core.mvp.runtime import MVPService
 app = FastAPI(
     title="Agentic Vectorial Graph RAG with Reinforcement Learning",
     version="1.0.0-mvp",
-    description="PFA — thèse sur les vagues de froid extrêmes en Europe",
+    description="Thesis on extreme cold spells in Europe",
 )
 app.add_middleware(
     CORSMiddleware,
@@ -133,7 +133,7 @@ def graph_subgraph(request: QuestionRequest) -> dict[str, Any]:
     try:
         return service.graph_retrieve(request.question, features["estimated_type"])
     except Exception as exc:
-        raise HTTPException(status_code=503, detail=f"Neo4j Aura indisponible ({type(exc).__name__})") from exc
+        raise HTTPException(status_code=503, detail=f"Neo4j Aura unavailable ({type(exc).__name__})") from exc
 
 
 @app.get("/agentic")

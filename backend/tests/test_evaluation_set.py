@@ -30,7 +30,7 @@ ROUTE_BY_TYPE = {
     "out_of_context": "abstain",
 }
 VALID_ROUTES = set(ROUTE_BY_TYPE.values())
-IDK = "Je ne sais pas."
+IDK = "I don't know."
 ANNEX_B_PAGES = set(range(150, 174))
 
 

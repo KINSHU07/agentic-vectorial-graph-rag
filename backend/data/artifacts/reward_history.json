@@ -1,20 +1,20 @@
 {
-  "computed_at": "2026-08-01T09:11:38.838258+00:00",
+  "computed_at": "2026-12-27T21:37:05.182762+00:00",
   "epochs": 160,
   "history": [
     {
       "epoch": 1,
       "epsilon": 0.3,
-      "mean_reward": 0.825,
-      "cumulative_reward": 13.2,
-      "routing_accuracy": 0.5
+      "mean_reward": 0.98125,
+      "cumulative_reward": 15.7,
+      "routing_accuracy": 0.5625
     },
     {
       "epoch": 2,
       "epsilon": 0.294393,
-      "mean_reward": 1.25625,
-      "cumulative_reward": 20.1,
-      "routing_accuracy": 0.625
+      "mean_reward": 1.33125,
+      "cumulative_reward": 21.3,
+      "routing_accuracy": 0.8125
     },
     {
       "epoch": 3,

@@ -56,18 +56,18 @@ def client():
 @pytest.mark.parametrize(
     ("question", "expected_action", "answer_prefix"),
     [
-        ("Comment l'OMM définit-elle une vague de froid ?", "use_vector", "L'Organisation"),
+        ("How does the World Meteorological Organisation define a cold wave?", "use_vector", "The World"),
         (
-            "Quel lien existe entre le blocage scandinave et les vagues de froid en Europe occidentale ?",
+            "By what path does Scandinavian blocking bring cold air, and what is the effect on France?",
             "use_graph",
-            "Un blocage scandinave",
+            "Scandinavian blocking",
         ),
         (
-            "Quelle relation existe entre le SWG et les analogues de circulation, et quel objectif cette méthode sert-elle ?",
+            "What is the link between the SWG and analogues of circulation, and which objective does it serve?",
             "use_hybrid",
-            "Le générateur stochastique",
+            "The stochastic weather generator",
         ),
-        ("Comment fonctionne la rétropropagation dans un réseau neuronal ?", "abstain", "Je ne sais pas."),
+        ("How does backpropagation work in a neural network?", "abstain", "I don't know."),
     ],
 )
 def test_four_demo_questions(client, question, expected_action, answer_prefix):
@@ -95,7 +95,7 @@ def test_critical_api_routes(client):
         assert client.get(route).status_code == 200
     subgraph = client.post(
         "/graph/subgraph",
-        json={"question": "Quel lien existe entre le blocage scandinave et les vagues de froid ?"},
+        json={"question": "What link exists between Scandinavian blocking and cold spells?"},
     )
     assert subgraph.status_code == 200
     assert subgraph.json()["source"] == "neo4j_aura"

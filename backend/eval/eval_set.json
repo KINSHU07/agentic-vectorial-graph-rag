@@ -6,12 +6,12 @@
   "questions": [
     {
       "question_id": "SEM_001",
-      "question": "Comment l'Organisation météorologique mondiale définit-elle une vague de froid ?",
+      "question": "How does the World Meteorological Organisation define a cold wave?",
       "question_type": "semantic",
       "expected_route": "use_vector",
       "difficulty": "easy",
       "split": "train",
-      "expected_answer": "L'Organisation météorologique mondiale (WMO) définit une vague de froid comme un événement météorologique généralement caractérisé par une chute brutale de la température de l'air près de la surface terrestre, conduisant à des valeurs extrêmement basses pouvant s'accompagner de conditions dangereuses telles que le gel et le verglas.",
+      "expected_answer": "The World Meteorological Organisation (WMO) defines a cold wave as a meteorological event generally characterized by a sharp drop in air temperature near the Earth's surface, leading to extremely low values that can be associated with hazardous conditions such as frost and icing.",
       "relevant_pages_pdf": [
         19
       ],
@@ -45,12 +45,12 @@
     },
     {
       "question_id": "SEM_002",
-      "question": "Qu'est-ce que l'indice WCC utilisé dans la thèse et comment est-il calculé ?",
+      "question": "What is the WCC index used in the thesis and how is it calculated?",
       "question_type": "semantic",
       "expected_route": "use_vector",
       "difficulty": "easy",
       "split": "train",
-      "expected_answer": "Le WCC (Western Europe Cold Circulation index) est un indice qui caractérise le schéma de circulation atmosphérique associé aux vagues de froid en Europe de l'Ouest. Il se calcule en soustrayant la moyenne du géopotentiel Z500 entre les zones (1°W - 9°E ; 40°N - 47°N) et (24°W - 13°W ; 62°N - 66°N), zones choisies comme maximum et minimum de la structure dipolaire identifiée.",
+      "expected_answer": "The WCC (Western Europe Cold Circulation) index characterizes the atmospheric circulation pattern associated with cold spells in Western Europe. It is calculated by subtracting the mean Z500 geopotential height between the areas (1°W - 9°E; 40°N - 47°N) and (24°W - 13°W; 62°N - 66°N), chosen as the maximum and minimum of the identified dipole structure.",
       "relevant_pages_pdf": [
         96
       ],
@@ -90,12 +90,12 @@
     },
     {
       "question_id": "SEM_003",
-      "question": "Qu'est-ce que l'ajustement dynamique (dynamical adjustment) et à quoi sert-il ?",
+      "question": "What is dynamical adjustment and what is it used for?",
       "question_type": "semantic",
       "expected_route": "use_vector",
       "difficulty": "medium",
       "split": "train",
-      "expected_answer": "L'ajustement dynamique est une technique des sciences du climat qui vise à estimer l'influence de la circulation atmosphérique sur une variable climatique de surface, par exemple la température de l'air en surface. Dans la thèse, il sert à séparer la composante induite par la circulation de la composante résiduelle (thermodynamique) des tendances de température hivernale.",
+      "expected_answer": "Dynamical adjustment is a climate science technique that estimates the influence of atmospheric circulation on a surface climate variable, such as surface air temperature. In the thesis it separates the circulation-induced component from the residual (thermodynamic) component of winter temperature trends.",
       "relevant_pages_pdf": [
         70
       ],
@@ -135,12 +135,12 @@
     },
     {
       "question_id": "SEM_004",
-      "question": "Pourquoi la thèse utilise-t-elle un générateur stochastique de temps avec échantillonnage d'importance empirique ?",
+      "question": "Why does the thesis use a stochastic weather generator with empirical importance sampling?",
       "question_type": "semantic",
       "expected_route": "use_vector",
       "difficulty": "medium",
       "split": "test",
-      "expected_answer": "Parce qu'il s'agit d'une méthode peu coûteuse en calcul qui combine des approches à la fois statistiques et physiques. Elle repose sur une discrétisation de l'espace des phases par les analogues de circulation, et elle est particulièrement adaptée aux événements de moyenne à longue durée, c'est-à-dire durant plus d'une semaine.",
+      "expected_answer": "Because it is a computationally cheap method that combines statistical and physical approaches. It relies on a discretization of the phase space by analogues of circulation, and is particularly suited to medium to long events, lasting more than a week.",
       "relevant_pages_pdf": [
         30
       ],
@@ -181,12 +181,12 @@
     },
     {
       "question_id": "SEM_005",
-      "question": "Quel était l'objectif général de la thèse et pourquoi les événements de froid extrême restent-ils peu étudiés ?",
+      "question": "What was the general objective of the thesis and why are extreme cold events still little studied?",
       "question_type": "semantic",
       "expected_route": "use_vector",
       "difficulty": "hard",
       "split": "train",
-      "expected_answer": "L'objectif général était d'explorer comment le changement climatique affecte les événements de froid extrême aux moyennes latitudes, et plus particulièrement en Europe. Ces événements restent peu étudiés parce que l'attention se concentre sur les vagues de chaleur extrême ; leurs impacts pourraient donc être sous-estimés, alors qu'ils affectent encore fortement la santé et les systèmes énergétiques.",
+      "expected_answer": "The general objective was to explore how climate change affects extreme cold events in the midlatitudes, particularly in Europe. These events remain little studied because attention focuses on extreme heatwaves, so their impacts may be underestimated although they still strongly affect health and energy systems.",
       "relevant_pages_pdf": [
         122
       ],
@@ -233,12 +233,12 @@
     },
     {
       "question_id": "SEM_006",
-      "question": "Comment la thèse justifie-t-elle la valeur retenue pour le paramètre alpha_T du générateur stochastique ?",
+      "question": "How does the thesis justify the value chosen for the alpha_T parameter of the stochastic generator?",
       "question_type": "semantic",
       "expected_route": "use_vector",
       "difficulty": "hard",
       "split": "test",
-      "expected_answer": "Avec une valeur de 0,2, seules quelques simulations atteignent des températures plus froides que l'hiver 1963. Une valeur supérieure à 0,5 permet de simuler une plus grande proportion d'événements extrêmes, mais les différences deviennent moins significatives au-delà de ce seuil. L'auteure a donc retenu la valeur 0,5 pour la suite de l'analyse.",
+      "expected_answer": "With a value of 0.2, only a few simulations reach temperatures colder than winter 1963. A value above 0.5 simulates a larger share of extreme events, but the differences become less significant beyond this threshold. The author therefore kept the value 0.5 for the rest of the analysis.",
       "relevant_pages_pdf": [
         45
       ],
@@ -284,12 +284,12 @@
     },
     {
       "question_id": "REL_001",
-      "question": "Par quel trajet le blocage scandinave amène-t-il l'air froid, et quelle en est la conséquence pour la France ?",
+      "question": "By what path does Scandinavian blocking bring cold air, and what is the effect on France?",
       "question_type": "relational",
       "expected_route": "use_graph",
       "difficulty": "easy",
       "split": "train",
-      "expected_answer": "Un blocage scandinave amène l'air froid en passant par la Sibérie et le nord-est de l'Europe. Cet air reste au-dessus des surfaces continentales ; cette configuration, parfois appelée « Moscou-Paris express », provoque généralement les vagues de froid les plus intenses sur l'Europe de l'Ouest et la France.",
+      "expected_answer": "Scandinavian blocking brings cold air across Siberia and north-eastern Europe. This air stays over continental surfaces; this configuration, sometimes called the Moscow-Paris express, generally causes the most intense cold spells over Western Europe and France.",
       "relevant_pages_pdf": [
         23
       ],
@@ -326,7 +326,7 @@
       "expected_relation": {
         "subject": "Scandinavian Blocking",
         "predicate": "CAUSES",
-        "object": "vagues de froid les plus intenses en Europe de l'Ouest et en France"
+        "object": "most intense cold spells in Western Europe and France"
       },
       "out_of_context_origin": null,
       "relevant_chunk_ids": [],
@@ -335,12 +335,12 @@
     },
     {
       "question_id": "REL_002",
-      "question": "Quels sont les quatre régimes de temps qui caractérisent la météo hivernale en Atlantique Nord selon la thèse ?",
+      "question": "Which four weather regimes characterize winter weather in the North Atlantic according to the thesis?",
       "question_type": "relational",
       "expected_route": "use_graph",
       "difficulty": "easy",
       "split": "train",
-      "expected_answer": "Les quatre régimes sont la phase positive et la phase négative de l'Oscillation nord-atlantique (NAO+ et NAO−), qui sont opposées, la dorsale atlantique (Atlantic ridge, AR) et le blocage scandinave (Scandinavian blocking, SB).",
+      "expected_answer": "The four regimes are the positive and negative phases of the North Atlantic Oscillation (NAO+ and NAO-), which are opposite, the Atlantic ridge (AR) and Scandinavian blocking (SB).",
       "relevant_pages_pdf": [
         21
       ],
@@ -371,7 +371,7 @@
       "expected_relation": {
         "subject": "NAO+, NAO-, Atlantic ridge, Scandinavian Blocking",
         "predicate": "CHARACTERIZE",
-        "object": "la circulation hivernale en Atlantique Nord"
+        "object": "North Atlantic winter circulation"
       },
       "out_of_context_origin": null,
       "relevant_chunk_ids": [],
@@ -380,12 +380,12 @@
     },
     {
       "question_id": "REL_003",
-      "question": "À quelle phase de l'Oscillation nord-atlantique l'hiver 1963 est-il associé, et que traduit cet indice ?",
+      "question": "Which phase of the North Atlantic Oscillation is winter 1963 associated with, and what does this index express?",
       "question_type": "relational",
       "expected_route": "use_graph",
       "difficulty": "medium",
       "split": "train",
-      "expected_answer": "L'hiver 1963 est associé à un indice NAO négatif. Un indice négatif traduit une différence de pression plus faible que la normale entre la dépression d'Islande et l'anticyclone des Açores.",
+      "expected_answer": "Winter 1963 is associated with a negative NAO index. A negative index expresses a weaker than normal pressure difference between the Iceland low and the Azores high.",
       "relevant_pages_pdf": [
         53
       ],
@@ -416,7 +416,7 @@
       "expected_relation": {
         "subject": "winter 1963",
         "predicate": "ASSOCIATED_WITH",
-        "object": "phase negative de la NAO"
+        "object": "negative NAO phase"
       },
       "out_of_context_origin": null,
       "relevant_chunk_ids": [],
@@ -425,12 +425,12 @@
     },
     {
       "question_id": "REL_004",
-      "question": "Quelle configuration du courant-jet Harnik et ses coauteurs relient-ils à la phase négative de la NAO ?",
+      "question": "Which jet stream configuration do Harnik and co-authors link to the negative phase of the NAO?",
       "question_type": "relational",
       "expected_route": "use_graph",
       "difficulty": "medium",
       "split": "test",
-      "expected_answer": "Harnik et al. (2014) relient la configuration de jet fusionné (merged jet) à une phase négative de l'Oscillation nord-atlantique et à des hivers anormaux.",
+      "expected_answer": "Harnik et al. (2014) link the merged jet configuration to a negative phase of the North Atlantic Oscillation and to anomalous winters.",
       "relevant_pages_pdf": [
         21
       ],
@@ -459,7 +459,7 @@
       "expected_relation": {
         "subject": "merged jet configuration",
         "predicate": "LINKED_TO",
-        "object": "phase negative de la NAO"
+        "object": "negative NAO phase"
       },
       "out_of_context_origin": null,
       "relevant_chunk_ids": [],
@@ -468,12 +468,12 @@
     },
     {
       "question_id": "REL_005",
-      "question": "Quel effet l'amplification arctique pourrait-elle avoir sur la météo hivernale des moyennes latitudes ?",
+      "question": "What effect could Arctic amplification have on midlatitude winter weather?",
       "question_type": "relational",
       "expected_route": "use_graph",
       "difficulty": "hard",
       "split": "train",
-      "expected_answer": "L'amplification arctique est présentée comme un mécanisme susceptible de conduire à une augmentation des conditions hivernales sévères aux moyennes latitudes. La thèse souligne toutefois que cet effet potentiel reste débattu et entouré d'incertitudes.",
+      "expected_answer": "Arctic amplification is presented as a mechanism that could lead to more severe winter conditions in the midlatitudes. The thesis stresses that this potential effect is still debated and uncertain.",
       "relevant_pages_pdf": [
         53
       ],
@@ -503,7 +503,7 @@
       "expected_relation": {
         "subject": "Arctic Amplification",
         "predicate": "MAY_INCREASE",
-        "object": "conditions hivernales severes aux moyennes latitudes"
+        "object": "severe winter conditions in the midlatitudes"
       },
       "out_of_context_origin": null,
       "relevant_chunk_ids": [],
@@ -512,12 +512,12 @@
     },
     {
       "question_id": "REL_006",
-      "question": "Quel événement stratosphérique de janvier 1963 a pu contribuer à maintenir les conditions anormales en Europe, et par quel mécanisme ?",
+      "question": "Which stratospheric event of January 1963 may have contributed to maintaining the anomalous conditions in Europe, and by what mechanism?",
       "question_type": "relational",
       "expected_route": "use_graph",
       "difficulty": "hard",
       "split": "test",
-      "expected_answer": "Un réchauffement stratosphérique soudain (SSW) s'est produit fin janvier 1963. Il s'est accompagné d'un affaiblissement du vortex polaire, ce qui a pu contribuer à maintenir la persistance des conditions anormales en Europe tout au long du mois de février.",
+      "expected_answer": "A sudden stratospheric warming (SSW) occurred in late January 1963. It came with a weakening of the polar vortex, which may have helped the anomalous conditions persist in Europe throughout February.",
       "relevant_pages_pdf": [
         69
       ],
@@ -545,9 +545,9 @@
         "Europe"
       ],
       "expected_relation": {
-        "subject": "sudden stratospheric warming de janvier 1963",
+        "subject": "January 1963 sudden stratospheric warming",
         "predicate": "WEAKENED_AND_MAINTAINED",
-        "object": "vortex polaire affaibli et persistance des conditions anormales en Europe"
+        "object": "weakened polar vortex and persistent anomalous conditions in Europe"
       },
       "out_of_context_origin": null,
       "relevant_chunk_ids": [],
@@ -556,12 +556,12 @@
     },
     {
       "question_id": "HYB_001",
-      "question": "Quel lien existe entre le blocage scandinave et l'intensité des vagues de froid en Europe de l'Ouest, et qu'ont en commun ce régime et la NAO négative ?",
+      "question": "What link exists between Scandinavian blocking and the intensity of cold spells in Western Europe, and what do this regime and the negative NAO have in common?",
       "question_type": "hybrid",
       "expected_route": "use_hybrid",
       "difficulty": "easy",
       "split": "train",
-      "expected_answer": "Le blocage scandinave amène l'air froid par la Sibérie et le nord-est de l'Europe ; cet air restant au-dessus des terres, cette configuration provoque les vagues de froid les plus intenses sur l'Europe de l'Ouest et la France. Ce régime et la phase négative de la NAO ont en commun un blocage sur l'Atlantique Nord, situé soit sur le Groenland, soit sur la Scandinavie.",
+      "expected_answer": "Scandinavian blocking brings cold air across Siberia and north-eastern Europe; as this air stays over land, this configuration causes the most intense cold spells over Western Europe and France. This regime and the negative NAO phase share a blocking over the North Atlantic, located over either Greenland or Scandinavia.",
       "relevant_pages_pdf": [
         22,
         23
@@ -609,9 +609,9 @@
         "Greenland"
       ],
       "expected_relation": {
-        "subject": "Scandinavian Blocking et NAO negative",
+        "subject": "Scandinavian Blocking and negative NAO",
         "predicate": "SHARE_MECHANISM",
-        "object": "blocage sur l'Atlantique Nord (Groenland ou Scandinavie)"
+        "object": "North Atlantic blocking (Greenland or Scandinavia)"
       },
       "out_of_context_origin": null,
       "relevant_chunk_ids": [],
@@ -620,12 +620,12 @@
     },
     {
       "question_id": "HYB_002",
-      "question": "Quelle relation la thèse établit-elle entre l'hiver 1963 et la NAO, et comment le courant-jet explique-t-il ces conditions ?",
+      "question": "What relation does the thesis establish between winter 1963 and the NAO, and how does the jet stream explain these conditions?",
       "question_type": "hybrid",
       "expected_route": "use_hybrid",
       "difficulty": "easy",
       "split": "train",
-      "expected_answer": "L'hiver 1963 est associé à un indice NAO négatif, traduisant une différence de pression plus faible que la normale entre la dépression d'Islande et l'anticyclone des Açores. Du point de vue dynamique, le courant-jet et les vents d'ouest associés ont été scindés et déplacés très au sud, la dépression étant décalée à l'est des Açores.",
+      "expected_answer": "Winter 1963 is associated with a negative NAO index, expressing a weaker than normal pressure difference between the Iceland low and the Azores high. Dynamically, the jet stream and the associated westerlies were split and shifted far south, with the low moved east of the Azores.",
       "relevant_pages_pdf": [
         53,
         69
@@ -663,7 +663,7 @@
       "expected_relation": {
         "subject": "winter 1963",
         "predicate": "ASSOCIATED_WITH",
-        "object": "NAO negative et courant-jet scinde et deplace vers le sud"
+        "object": "negative NAO and a split, southward-shifted jet stream"
       },
       "out_of_context_origin": null,
       "relevant_chunk_ids": [],
@@ -672,12 +672,12 @@
     },
     {
       "question_id": "HYB_003",
-      "question": "À quoi la thèse utilise-t-elle l'indice WCC vis-à-vis des modèles CMIP6, et pourquoi cet indice est-il préférable à un indice NAO classique ?",
+      "question": "What does the thesis use the WCC index for with CMIP6 models, and why is this index preferable to a classical NAO index?",
       "question_type": "hybrid",
       "expected_route": "use_hybrid",
       "difficulty": "medium",
       "split": "train",
-      "expected_answer": "L'indice WCC sert d'abord à évaluer dans quelle mesure les modèles CMIP6 reproduisent des mécanismes semblables à ceux observés sur la période historique, puis à établir un lien causal entre la circulation atmosphérique identifiée et les vagues de froid extrême en France. Il est préférable à un indice NAO quotidien classique parce qu'il est corrélé plus fortement à la température quotidienne en France en hiver (r = 0,65 contre r = 0,36 pour la NAO), étant taillé pour ce type d'événement et cette région.",
+      "expected_answer": "The WCC index is first used to assess how well CMIP6 models reproduce mechanisms similar to those observed over the historical period, then to establish a causal link between the identified circulation and extreme cold spells in France. It is preferable to a classical daily NAO index because it correlates more strongly with daily winter temperature in France (r = 0.65 against r = 0.36 for the NAO), being tailored to this type of event and region.",
       "relevant_pages_pdf": [
         87,
         96
@@ -727,7 +727,7 @@
       "expected_relation": {
         "subject": "WCC",
         "predicate": "OUTPERFORMS_FOR_COLD_SPELLS",
-        "object": "indice NAO quotidien classique"
+        "object": "classical daily NAO index"
       },
       "out_of_context_origin": null,
       "relevant_chunk_ids": [],
@@ -736,12 +736,12 @@
     },
     {
       "question_id": "HYB_004",
-      "question": "Quel est le lien entre le générateur stochastique de temps et les analogues de circulation, et quel objectif de la thèse cela sert-il ?",
+      "question": "What is the link between the stochastic weather generator and analogues of circulation, and which objective of the thesis does it serve?",
       "question_type": "hybrid",
       "expected_route": "use_hybrid",
       "difficulty": "medium",
       "split": "test",
-      "expected_answer": "Le générateur stochastique de temps repose sur une discrétisation de l'espace des phases par les analogues de circulation. Ce lien sert le premier objectif de la thèse : adapter et améliorer le SWG existant, fondé sur ces analogues, pour simuler des événements de froid extrême dans une approche de type storyline.",
+      "expected_answer": "The stochastic weather generator relies on a discretization of the phase space by analogues of circulation. This link serves the first objective of the thesis: to adapt and improve the existing analogue-based SWG to simulate extreme cold events in a storyline approach.",
       "relevant_pages_pdf": [
         30,
         31
@@ -784,7 +784,7 @@
       "expected_relation": {
         "subject": "SWG",
         "predicate": "BASED_ON",
-        "object": "analogues de circulation"
+        "object": "analogues of circulation"
       },
       "out_of_context_origin": null,
       "relevant_chunk_ids": [],
@@ -793,12 +793,12 @@
     },
     {
       "question_id": "HYB_005",
-      "question": "Quelle relation la thèse établit-elle entre le SWG et la méthode d'ensemble boosting, et comment explique-t-elle l'écart d'intensité observé ?",
+      "question": "What relation does the thesis establish between the SWG and the ensemble boosting method, and how does it explain the observed difference in intensity?",
       "question_type": "hybrid",
       "expected_route": "use_hybrid",
       "difficulty": "hard",
       "split": "train",
-      "expected_answer": "La thèse compare le SWG à un autre algorithme d'événements rares, la méthode de splitting dite « ensemble boosting » de Gessner et al. (2021) ; l'approche du SWG, qui consiste à rejouer des trajectoires alternatives d'événements extrêmes préexistants, en est proche. Les deux méthodes donnent des résultats très similaires et cohérents. Les hivers simulés par le SWG sont toutefois légèrement moins intenses, parce que le SWG est contraint par ses données d'entrée.",
+      "expected_answer": "The thesis compares the SWG with another rare event algorithm, the splitting method called ensemble boosting by Gessner et al. (2021); the SWG approach, which replays alternative trajectories of existing extreme events, is close to it. Both methods give very similar and consistent results. The winters simulated by the SWG are however slightly less intense, because the SWG is constrained by its input data.",
       "relevant_pages_pdf": [
         95,
         122
@@ -853,7 +853,7 @@
       "expected_relation": {
         "subject": "SWG",
         "predicate": "COMPARED_TO",
-        "object": "ensemble boosting de Gessner et al. (2021)"
+        "object": "ensemble boosting by Gessner et al. (2021)"
       },
       "out_of_context_origin": null,
       "relevant_chunk_ids": [],
@@ -862,12 +862,12 @@
     },
     {
       "question_id": "HYB_006",
-      "question": "Quelle contrainte le nombre d'analogues impose-t-il aux résultats du SWG, et quelle amélioration la thèse propose-t-elle ?",
+      "question": "What constraint does the number of analogues put on the SWG results, and what improvement does the thesis propose?",
       "question_type": "hybrid",
       "expected_route": "use_hybrid",
       "difficulty": "hard",
       "split": "test",
-      "expected_answer": "Se limiter à K = 20 analogues, pour préserver la qualité des analogues, contraint les résultats du SWG. La thèse propose de calculer les analogues sur les membres d'ensembles de simulations de grande taille, tels que ceux fournis par certains modèles CMIP6 : cela permettrait d'utiliser un nombre d'analogues plus élevé à chaque pas de temps tout en maintenant une qualité d'analogues élevée.",
+      "expected_answer": "Limiting the analogues to K = 20, to preserve their quality, constrains the SWG results. The thesis proposes computing analogues on the members of large ensembles of simulations, such as those of some CMIP6 models: this would allow more analogues at each time step while keeping high analogue quality.",
       "relevant_pages_pdf": [
         123
       ],
@@ -907,9 +907,9 @@
         "CMIP6"
       ],
       "expected_relation": {
-        "subject": "nombre d'analogues K",
+        "subject": "number of analogues K",
         "predicate": "CONSTRAINS",
-        "object": "resultats du SWG"
+        "object": "SWG results"
       },
       "out_of_context_origin": null,
       "relevant_chunk_ids": [],
@@ -918,12 +918,12 @@
     },
     {
       "question_id": "OOC_001",
-      "question": "Quelles ont été les causes de la « rain bomb » australienne de 2022 ?",
+      "question": "What were the causes of the 2022 Australian rain bomb?",
       "question_type": "out_of_context",
       "expected_route": "abstain",
       "difficulty": "easy",
       "split": "train",
-      "expected_answer": "Je ne sais pas.",
+      "expected_answer": "I don't know.",
       "relevant_pages_pdf": [],
       "relevant_pages_these": [],
       "relevant_sections": [],
@@ -937,12 +937,12 @@
     },
     {
       "question_id": "OOC_002",
-      "question": "Comment des ensembles de simulations climatiques ont-ils servi à anticiper les canicules des Jeux olympiques de Paris 2024 ?",
+      "question": "How were ensembles of simulations used to anticipate heatwaves at the Paris 2024 Olympic Games?",
       "question_type": "out_of_context",
       "expected_route": "abstain",
       "difficulty": "medium",
       "split": "train",
-      "expected_answer": "Je ne sais pas.",
+      "expected_answer": "I don't know.",
       "relevant_pages_pdf": [],
       "relevant_pages_these": [],
       "relevant_sections": [],
@@ -956,12 +956,12 @@
     },
     {
       "question_id": "OOC_003",
-      "question": "Quelle méthode d'attribution au changement climatique a été appliquée aux précipitations extrêmes du Queensland en 2022 ?",
+      "question": "Which attribution method was applied to the extreme rainfall in Queensland in 2022?",
       "question_type": "out_of_context",
       "expected_route": "abstain",
       "difficulty": "hard",
       "split": "test",
-      "expected_answer": "Je ne sais pas.",
+      "expected_answer": "I don't know.",
       "relevant_pages_pdf": [],
       "relevant_pages_these": [],
       "relevant_sections": [],
@@ -975,12 +975,12 @@
     },
     {
       "question_id": "OOC_004",
-      "question": "Quels sont les principaux symptômes de la grippe saisonnière ?",
+      "question": "What are the main symptoms of seasonal flu?",
       "question_type": "out_of_context",
       "expected_route": "abstain",
       "difficulty": "easy",
       "split": "train",
-      "expected_answer": "Je ne sais pas.",
+      "expected_answer": "I don't know.",
       "relevant_pages_pdf": [],
       "relevant_pages_these": [],
       "relevant_sections": [],
@@ -994,12 +994,12 @@
     },
     {
       "question_id": "OOC_005",
-      "question": "Comment fonctionne l'algorithme de rétropropagation du gradient dans un réseau de neurones ?",
+      "question": "How does the backpropagation algorithm work in a neural network?",
       "question_type": "out_of_context",
       "expected_route": "abstain",
       "difficulty": "medium",
       "split": "train",
-      "expected_answer": "Je ne sais pas.",
+      "expected_answer": "I don't know.",
       "relevant_pages_pdf": [],
       "relevant_pages_these": [],
       "relevant_sections": [],
@@ -1013,12 +1013,12 @@
     },
     {
       "question_id": "OOC_006",
-      "question": "Quelles sont les conséquences de l'inflation sur le marché immobilier français ?",
+      "question": "What are the consequences of inflation on the French property market?",
       "question_type": "out_of_context",
       "expected_route": "abstain",
       "difficulty": "hard",
       "split": "test",
-      "expected_answer": "Je ne sais pas.",
+      "expected_answer": "I don't know.",
       "relevant_pages_pdf": [],
       "relevant_pages_these": [],
       "relevant_sections": [],

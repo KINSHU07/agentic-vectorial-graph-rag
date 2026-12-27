@@ -1,6 +1,6 @@
 # Controle qualite de l'ingestion - echantillons reels
 
-Genere le 2026-08-01T08:02:37+00:00 par le pipeline d'ingestion v1.1.0.
+Genere le 2026-12-27T21:28:39+00:00 par le pipeline d'ingestion v1.1.0.
 
 Tous les extraits ci-dessous sont copies tels quels depuis le corpus produit.
 

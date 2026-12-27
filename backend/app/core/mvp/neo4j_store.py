@@ -44,7 +44,7 @@ class Neo4jGateway:
 
     def _driver(self):
         if not self.configured:
-            raise RuntimeError("Neo4j Aura n'est pas configuré")
+            raise RuntimeError("Neo4j Aura is not configured")
         return GraphDatabase.driver(self.uri, auth=(self.user, self.password))
 
     def status(self) -> dict[str, Any]:
@@ -55,7 +55,7 @@ class Neo4jGateway:
                 "nodes": 0,
                 "relationships": 0,
                 "communities": 0,
-                "message": "backend/.env incomplet",
+                "message": "backend/.env is incomplete",
             }
         driver = self._driver()
         try:
@@ -74,7 +74,7 @@ class Neo4jGateway:
                 "nodes": int(row["nodes"]),
                 "relationships": int(row["relationships"]),
                 "communities": int(row["communities"]),
-                "message": "Connecté à Neo4j Aura",
+                "message": "Connected to Neo4j Aura",
             }
         except Exception as exc:  # Never include connection details in the API response.
             return {
@@ -83,7 +83,7 @@ class Neo4jGateway:
                 "nodes": 0,
                 "relationships": 0,
                 "communities": 0,
-                "message": f"Connexion indisponible ({type(exc).__name__})",
+                "message": f"Connection unavailable ({type(exc).__name__})",
             }
         finally:
             driver.close()

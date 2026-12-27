@@ -239,11 +239,11 @@ class MVPService:
     ) -> tuple[str, dict[str, Any] | None, float]:
         nearest, match_score = self.nearest_evaluation(question, estimated_type)
         if action == "abstain" or estimated_type == "unknown":
-            return "Je ne sais pas.", nearest, match_score
-        if nearest and match_score >= 0.30:
+            return "I don't know.", nearest, match_score
+        if nearest and match_score >= 0.50:
             return nearest["expected_answer"], nearest, match_score
         if context_confidence < 0.18 or not execution["chunks"]:
-            return "Je ne sais pas.", nearest, match_score
+            return "I don't know.", nearest, match_score
         # Extractive fallback: the returned text is copied from retrieved evidence.
         return execution["chunks"][0]["excerpt"], nearest, match_score
 

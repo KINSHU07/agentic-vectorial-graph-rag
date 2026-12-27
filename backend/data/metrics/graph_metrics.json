@@ -1,14 +1,13 @@
 {
-  "computed_at": "2026-08-01T08:56:18.668556+00:00",
+  "computed_at": "2026-12-27T21:37:02.490314+00:00",
   "seed": 42,
-  "nodes": 66,
-  "edges": 171,
-  "simple_edges": 169,
-  "density": 0.07878788,
-  "connected_components": 13,
+  "nodes": 65,
+  "edges": 169,
+  "simple_edges": 168,
+  "density": 0.08076923,
+  "connected_components": 12,
   "component_sizes": [
-    50,
-    2,
+    51,
     2,
     2,
     2,
@@ -21,8 +20,8 @@
     1,
     1
   ],
-  "community_count": 16,
-  "modularity": 0.28117013,
+  "community_count": 17,
+  "modularity": 0.26656392,
   "communities": [
     {
       "community_id": 0,
@@ -33,47 +32,36 @@
     },
     {
       "community_id": 1,
-      "size": 18,
+      "size": 7,
       "members": [
-        "AA",
-        "AMOC",
-        "Atlantic ridge",
-        "CAO",
-        "ECMWF",
-        "Europe",
-        "Greenland",
-        "NAO",
-        "NAO-",
-        "QBO",
-        "SB",
-        "SSW",
+        "AR6",
+        "EEA",
+        "France",
+        "IPCC",
         "Siberia",
-        "Western Europe",
-        "conditions hivernales severes aux moyennes latitudes",
-        "jet stream",
-        "polar vortex",
-        "vagues de froid les plus intenses en Europe de l'Ouest et en France"
+        "climate change",
+        "midlatitudes"
       ]
     },
     {
       "community_id": 2,
-      "size": 1,
+      "size": 8,
       "members": [
-        "Azores high"
+        "Atlantic ridge",
+        "Greenland",
+        "NAO",
+        "NAO-",
+        "SB",
+        "Western Europe",
+        "jet stream",
+        "most intense cold spells in Western Europe and France"
       ]
     },
     {
       "community_id": 3,
-      "size": 8,
+      "size": 1,
       "members": [
-        "CMIP",
-        "CMIP5",
-        "CMIP6",
-        "GCM",
-        "SSP",
-        "WCC",
-        "Z500",
-        "indice NAO quotidien classique"
+        "Azores high"
       ]
     },
     {
@@ -85,232 +73,248 @@
     },
     {
       "community_id": 5,
-      "size": 15,
-      "members": [
-        "AR6",
-        "EEA",
-        "Gessner et al.",
-        "IPCC",
-        "SWG",
-        "analogues",
-        "analogues de circulation",
-        "analogues of circulation",
-        "atmospheric circulation",
-        "climate change",
-        "dynamical adjustment",
-        "ensemble boosting",
-        "ensemble boosting de Gessner et al. (2021)",
-        "extreme cold events",
-        "midlatitudes"
-      ]
-    },
-    {
-      "community_id": 6,
       "size": 1,
       "members": [
         "Iceland low"
       ]
     },
     {
-      "community_id": 7,
+      "community_id": 6,
       "size": 2,
       "members": [
-        "NAO+, NAO-, Atlantic ridge, Scandinavian Blocking",
-        "la circulation hivernale en Atlantique Nord"
+        "January 1963 sudden stratospheric warming",
+        "weakened polar vortex and persistent anomalous conditions in Europe"
       ]
     },
     {
-      "community_id": 8,
+      "community_id": 7,
       "size": 1,
       "members": [
         "NOAA"
       ]
     },
     {
-      "community_id": 9,
-      "size": 1,
+      "community_id": 8,
+      "size": 2,
       "members": [
-        "TPT"
+        "NAO+, NAO-, Atlantic ridge, Scandinavian Blocking",
+        "North Atlantic winter circulation"
+      ]
+    },
+    {
+      "community_id": 9,
+      "size": 10,
+      "members": [
+        "AA",
+        "AMOC",
+        "CAO",
+        "ECMWF",
+        "Europe",
+        "QBO",
+        "SSW",
+        "dynamical adjustment",
+        "polar vortex",
+        "severe winter conditions in the midlatitudes"
       ]
     },
     {
       "community_id": 10,
       "size": 2,
       "members": [
-        "Scandinavian Blocking et NAO negative",
-        "blocage sur l'Atlantique Nord (Groenland ou Scandinavie)"
+        "North Atlantic blocking (Greenland or Scandinavia)",
+        "Scandinavian Blocking and negative NAO"
       ]
     },
     {
       "community_id": 11,
-      "size": 9,
+      "size": 1,
       "members": [
-        "DJF",
-        "France",
-        "NAO negative et courant-jet scinde et deplace vers le sud",
-        "WMO",
-        "cold wave",
-        "empirical importance sampling",
-        "merged jet configuration",
-        "phase negative de la NAO",
-        "winter 1963"
+        "TPT"
       ]
     },
     {
       "community_id": 12,
-      "size": 1,
+      "size": 8,
       "members": [
-        "merged jet"
+        "CMIP",
+        "CMIP5",
+        "CMIP6",
+        "GCM",
+        "SSP",
+        "WCC",
+        "Z500",
+        "classical daily NAO index"
       ]
     },
     {
       "community_id": 13,
-      "size": 2,
+      "size": 16,
       "members": [
-        "nombre d'analogues K",
-        "resultats du SWG"
+        "DJF",
+        "Gessner et al.",
+        "SWG",
+        "SWG results",
+        "WMO",
+        "analogues",
+        "analogues of circulation",
+        "atmospheric circulation",
+        "cold wave",
+        "empirical importance sampling",
+        "ensemble boosting",
+        "ensemble boosting by Gessner et al. (2021)",
+        "extreme cold events",
+        "negative NAO and a split, southward-shifted jet stream",
+        "number of analogues K",
+        "winter 1963"
       ]
     },
     {
       "community_id": 14,
       "size": 1,
       "members": [
-        "severe winter weather"
+        "merged jet"
       ]
     },
     {
       "community_id": 15,
       "size": 2,
       "members": [
-        "sudden stratospheric warming de janvier 1963",
-        "vortex polaire affaibli et persistance des conditions anormales en Europe"
+        "merged jet configuration",
+        "negative NAO phase"
+      ]
+    },
+    {
+      "community_id": 16,
+      "size": 1,
+      "members": [
+        "severe winter weather"
       ]
     }
   ],
   "top_degree_centrality": [
     {
       "name": "Europe",
-      "value": 0.47692308
+      "value": 0.484375
     },
     {
       "name": "SWG",
-      "value": 0.33846154
+      "value": 0.34375
     },
     {
       "name": "France",
-      "value": 0.30769231
+      "value": 0.3125
     },
     {
       "name": "atmospheric circulation",
-      "value": 0.27692308
+      "value": 0.28125
     },
     {
       "name": "winter 1963",
-      "value": 0.26153846
+      "value": 0.265625
     },
     {
       "name": "CMIP6",
-      "value": 0.23076923
+      "value": 0.234375
     },
     {
       "name": "analogues",
-      "value": 0.23076923
-    },
-    {
-      "name": "Western Europe",
-      "value": 0.21538462
+      "value": 0.234375
     },
     {
       "name": "extreme cold events",
-      "value": 0.21538462
+      "value": 0.234375
+    },
+    {
+      "name": "Western Europe",
+      "value": 0.21875
     },
     {
       "name": "NAO",
-      "value": 0.2
+      "value": 0.203125
     }
   ],
   "top_betweenness_centrality": [
     {
       "name": "Europe",
-      "value": 0.22304753
-    },
-    {
-      "name": "winter 1963",
-      "value": 0.07610701
+      "value": 0.23396556
     },
     {
       "name": "SWG",
-      "value": 0.07593782
+      "value": 0.09246005
+    },
+    {
+      "name": "winter 1963",
+      "value": 0.08028283
     },
     {
       "name": "climate change",
-      "value": 0.06844284
+      "value": 0.07204861
     },
     {
       "name": "CMIP6",
-      "value": 0.05655597
+      "value": 0.05934346
     },
     {
       "name": "France",
-      "value": 0.03731467
+      "value": 0.03867445
     },
     {
       "name": "NAO",
-      "value": 0.03032069
+      "value": 0.03235189
     },
     {
       "name": "atmospheric circulation",
-      "value": 0.02913925
+      "value": 0.03067607
+    },
+    {
+      "name": "analogues",
+      "value": 0.02674906
     },
     {
       "name": "WCC",
-      "value": 0.02509039
-    },
-    {
-      "name": "AA",
-      "value": 0.02395488
+      "value": 0.02638294
     }
   ],
   "top_closeness_centrality": [
     {
       "name": "Europe",
-      "value": 0.53534002
+      "value": 0.54253472
     },
     {
       "name": "SWG",
-      "value": 0.46173077
+      "value": 0.47637195
     },
     {
       "name": "France",
-      "value": 0.45603039
+      "value": 0.46502976
     },
     {
       "name": "atmospheric circulation",
-      "value": 0.43974359
-    },
-    {
-      "name": "analogues",
-      "value": 0.41042735
+      "value": 0.44899425
     },
     {
       "name": "extreme cold events",
-      "value": 0.41042735
+      "value": 0.42925824
+    },
+    {
+      "name": "analogues",
+      "value": 0.42459239
     },
     {
       "name": "winter 1963",
-      "value": 0.41042735
+      "value": 0.42002688
     },
     {
       "name": "Western Europe",
-      "value": 0.40591716
+      "value": 0.41555851
     },
     {
       "name": "CMIP6",
-      "value": 0.40150502
+      "value": 0.41118421
     },
     {
       "name": "NAO",
-      "value": 0.39296236
+      "value": 0.40270619
     }
   ],
   "relations_by_type": {
@@ -318,10 +322,10 @@
     "ASSOCIATED_WITH": 7,
     "INFLUENCES": 3,
     "USES": 1,
-    "CO_OCCURS_WITH": 159
+    "CO_OCCURS_WITH": 157
   },
   "relations_by_extraction_method": {
     "verified_evaluation_annotation": 12,
-    "gazetteer_cooccurrence": 159
+    "gazetteer_cooccurrence": 157
   }
 }
