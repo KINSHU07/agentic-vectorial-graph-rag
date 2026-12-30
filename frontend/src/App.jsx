@@ -254,7 +254,7 @@ export default function App() {
     <div className="app-shell">
       <header>
         <div className="brand-mark">VG</div>
-        <div><div className="eyebrow">Final-year project · AI</div><h1>Agentic Vector–Graph RAG</h1><p>Reinforcement learning applied to extreme cold spells in Europe</p></div>
+        <div><div className="eyebrow">Deep Learning course project</div><h1>Agentic Vector–Graph RAG</h1><p>Reinforcement learning applied to extreme cold spells in Europe</p></div>
         <div className={`live-status ${health.data?.neo4j?.connected ? 'online' : ''}`}><span/><div><small>System</small><b>{health.data?.neo4j?.connected ? 'Operational' : 'Checking…'}</b></div></div>
       </header>
       <nav>{TABS.map((item, index) => <button key={item} className={tab === item ? 'active' : ''} onClick={() => setTab(item)}><span>0{index + 1}</span>{item}</button>)}</nav>
